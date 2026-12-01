@@ -1,5 +1,5 @@
 {
-  "queryIndex": 11,
+  "queryIndex": 12,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -180,6 +180,15 @@
       "subs": 58200,
       "category": "tech",
       "addedAt": "2026-11-26T12:43:03.618Z"
+    },
+    "UC65hTmyQXTmn-MHHIj_awow": {
+      "channelId": "UC65hTmyQXTmn-MHHIj_awow",
+      "title": "Tech On Trend",
+      "thumb": "https://yt3.ggpht.com/ql7weqrLicoaw2gc8vyTe6PH15oGbL2743phhf2VGz0SH-mLLfrClKkdnEjF-VDgTmxwP0An=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UU65hTmyQXTmn-MHHIj_awow",
+      "subs": 318000,
+      "category": "tech",
+      "addedAt": "2026-12-01T06:56:52.983Z"
     }
   }
 }
