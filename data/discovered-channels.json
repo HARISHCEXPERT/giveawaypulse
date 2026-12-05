@@ -1,5 +1,5 @@
 {
-  "queryIndex": 16,
+  "queryIndex": 17,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -243,6 +243,15 @@
       "subs": 278000,
       "category": "gaming",
       "addedAt": "2026-12-05T04:25:37.174Z"
+    },
+    "UCSiDGb0MnHFGjs4E2WKvShw": {
+      "channelId": "UCSiDGb0MnHFGjs4E2WKvShw",
+      "title": "MR. INDIAN HACKER",
+      "thumb": "https://yt3.ggpht.com/LEbgOamka985TcXWUMeAVOzx3c0AZCyYjiiK-kb8uONftdu9yP3NPBL0Hr1-MuftF-fNKoQP=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUSiDGb0MnHFGjs4E2WKvShw",
+      "subs": 54200000,
+      "category": "gaming",
+      "addedAt": "2026-12-05T14:26:27.126Z"
     }
   }
 }
