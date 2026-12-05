@@ -1,5 +1,5 @@
 {
-  "queryIndex": 17,
+  "queryIndex": 18,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -252,6 +252,15 @@
       "subs": 54200000,
       "category": "gaming",
       "addedAt": "2026-12-05T14:26:27.126Z"
+    },
+    "UC487FZX-RwumY3xDWAL4o7g": {
+      "channelId": "UC487FZX-RwumY3xDWAL4o7g",
+      "title": "Robot24com",
+      "thumb": "https://yt3.ggpht.com/JyFrTWgIXc-tArMblVxKOsdoRAH5Ih32s-qzxvlkOfnExc55PK3fF8OoQ0183vUXb-47WXgk7w=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UU487FZX-RwumY3xDWAL4o7g",
+      "subs": 103000,
+      "category": "tech",
+      "addedAt": "2026-12-05T22:20:32.456Z"
     }
   }
 }
