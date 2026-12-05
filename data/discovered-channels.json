@@ -1,5 +1,5 @@
 {
-  "queryIndex": 15,
+  "queryIndex": 16,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -189,6 +189,60 @@
       "subs": 318000,
       "category": "tech",
       "addedAt": "2026-12-01T06:56:52.983Z"
+    },
+    "UCshtv-_aGCOZuBCcbBviw5g": {
+      "channelId": "UCshtv-_aGCOZuBCcbBviw5g",
+      "title": "Oliver GG Live",
+      "thumb": "https://yt3.ggpht.com/1tbJCAF0B7NyIXrlgZHSgtM9ujEl74naIIyTKZQjmH-FPKpY-nxeR73xN6uIyrQp4OEOTgEFSWo=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUshtv-_aGCOZuBCcbBviw5g",
+      "subs": 83500,
+      "category": "gaming",
+      "addedAt": "2026-12-05T04:25:37.169Z"
+    },
+    "UCXJ2trdctXiiYpIWqvCXY3g": {
+      "channelId": "UCXJ2trdctXiiYpIWqvCXY3g",
+      "title": "Shivani Gaming",
+      "thumb": "https://yt3.ggpht.com/trszlm0iLAJeH_IurNdDZygWVI5SPi-YkEFAoiOjasxoGtV7E5ajbOeaYvdTqJK3_BCs_Dc6tw=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUXJ2trdctXiiYpIWqvCXY3g",
+      "subs": 128000,
+      "category": "gaming",
+      "addedAt": "2026-12-05T04:25:37.170Z"
+    },
+    "UCjxosyyAtMEgM23irGigM5g": {
+      "channelId": "UCjxosyyAtMEgM23irGigM5g",
+      "title": "PrincePlay",
+      "thumb": "https://yt3.ggpht.com/Iuez3mgnbILcCljTr9EYxjQAEF92JcAaEY2cX1LoxT_v4JTKeUXWjYsDS1JI01a4VXvwuT6srg=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUjxosyyAtMEgM23irGigM5g",
+      "subs": 73200,
+      "category": "other",
+      "addedAt": "2026-12-05T04:25:37.172Z"
+    },
+    "UCcxJW_gtbra-hqVs-LdaJeA": {
+      "channelId": "UCcxJW_gtbra-hqVs-LdaJeA",
+      "title": "RAI ICONIC",
+      "thumb": "https://yt3.ggpht.com/KwwvmY2eycrgMxop1MnjbHJ3TIF2PsuY8QS2V0bipxIqzJFkCBcq8ZRBgXEi-qIZe2p72ZWMHg=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUcxJW_gtbra-hqVs-LdaJeA",
+      "subs": 439000,
+      "category": "gaming",
+      "addedAt": "2026-12-05T04:25:37.173Z"
+    },
+    "UCUsXrpXcjBOg48ifZxobIeA": {
+      "channelId": "UCUsXrpXcjBOg48ifZxobIeA",
+      "title": "DC GMR 100k",
+      "thumb": "https://yt3.ggpht.com/JH0hr1UtKWCRcze1XtaFZz0fXvZ6OoxaLjG-elFUX4E6p49-mjRqu8-ytlXXNJGCQcZN02jx=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUUsXrpXcjBOg48ifZxobIeA",
+      "subs": 54900,
+      "category": "gaming",
+      "addedAt": "2026-12-05T04:25:37.173Z"
+    },
+    "UCo5uPI5l3msUDyPHv5wxmKw": {
+      "channelId": "UCo5uPI5l3msUDyPHv5wxmKw",
+      "title": "NS MAHI GAMING",
+      "thumb": "https://yt3.ggpht.com/WZ_gwajmes4-DDFB--TQP6T9n1pL2bT6k1fLfyY3mt--PGyW24aK_33QlGayizhmxkWBb3OOCdY=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUo5uPI5l3msUDyPHv5wxmKw",
+      "subs": 278000,
+      "category": "gaming",
+      "addedAt": "2026-12-05T04:25:37.174Z"
     }
   }
 }
