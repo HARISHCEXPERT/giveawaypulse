@@ -1,5 +1,5 @@
 {
-  "queryIndex": 20,
+  "queryIndex": 21,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -270,6 +270,15 @@
       "subs": 190000,
       "category": "gaming",
       "addedAt": "2026-12-09T02:40:59.357Z"
+    },
+    "UCarZ_zO2qPqD9pOWMcyRK2g": {
+      "channelId": "UCarZ_zO2qPqD9pOWMcyRK2g",
+      "title": "MIKASA TROLLS",
+      "thumb": "https://yt3.ggpht.com/33-UGUdFU8sWp2O2CNVJLkrk6S39MlEB8KGAQjj_k29qy7J83t_QEhs8tVkgCntbO_-rV7IR8g=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUarZ_zO2qPqD9pOWMcyRK2g",
+      "subs": 109000,
+      "category": "other",
+      "addedAt": "2026-12-09T16:52:56.813Z"
     }
   }
 }
