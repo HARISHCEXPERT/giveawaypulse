@@ -1,5 +1,5 @@
 {
-  "queryIndex": 19,
+  "queryIndex": 20,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -261,6 +261,15 @@
       "subs": 103000,
       "category": "tech",
       "addedAt": "2026-12-05T22:20:32.456Z"
+    },
+    "UCM7ETKpvxkctg533YjcSOhA": {
+      "channelId": "UCM7ETKpvxkctg533YjcSOhA",
+      "title": "Spudd Gaming",
+      "thumb": "https://yt3.ggpht.com/9CPw0o1nSgoTk79IUsD60J-eNAKwm0XCol9hTmEoUYmD-2yaKUwDbBmEfhsNEVq_kgJDg0s1Hh4=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUM7ETKpvxkctg533YjcSOhA",
+      "subs": 190000,
+      "category": "gaming",
+      "addedAt": "2026-12-09T02:40:59.357Z"
     }
   }
 }
