@@ -1,5 +1,5 @@
 {
-  "queryIndex": 23,
+  "queryIndex": 24,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -279,6 +279,24 @@
       "subs": 109000,
       "category": "other",
       "addedAt": "2026-12-09T16:52:56.813Z"
+    },
+    "UCVD3c6_FJ54pPTAhA6I47Ew": {
+      "channelId": "UCVD3c6_FJ54pPTAhA6I47Ew",
+      "title": "WTOC",
+      "thumb": "https://yt3.ggpht.com/R6O5EUTCY6Z_36A19hKzzEi5By0Gu0-sN51juRDC4e1mCNx062JyiHJHb8FZbfqqVmIjzqvj9A=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUVD3c6_FJ54pPTAhA6I47Ew",
+      "subs": 55700,
+      "category": "other",
+      "addedAt": "2026-12-12T08:15:01.142Z"
+    },
+    "UCorzs5sexuYapK_aZk8VwGw": {
+      "channelId": "UCorzs5sexuYapK_aZk8VwGw",
+      "title": "SHIV BOSS YT ",
+      "thumb": "https://yt3.ggpht.com/dTEtdLCiUoBRIduGO06GGCZ77CBdrME7BVw-cF7S1QORejwX_zWECOC5qDib5JkEW-TNWoZ-pg=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUorzs5sexuYapK_aZk8VwGw",
+      "subs": 1030000,
+      "category": "gaming",
+      "addedAt": "2026-12-12T08:15:01.142Z"
     }
   }
 }
