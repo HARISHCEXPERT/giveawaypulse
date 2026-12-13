@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:15:06.867Z",
+  "updatedAt": "2026-12-13T13:36:16.040Z",
   "channelsTracked": 45,
   "items": [
     {
@@ -20515,7 +20515,7 @@
         "sup:\\bprize\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "NXG8MIVe7ZY",
@@ -20574,7 +20574,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "sz2ACnInZ2k",
@@ -20604,7 +20604,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "M6d-bU-eoRQ",
@@ -20631,7 +20631,7 @@
         "title:\\bjeeto\\b|\\bjeetiye\\b|\\bjitiye\\b|जीतो|जीतिए|जीतें"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "RMdN7ko5gsY",
@@ -20661,7 +20661,7 @@
         "sup:\\bcomment\\b.*\\b(below|karo|kare|kijiye)\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "jDBY0z-zYB8",
@@ -20691,7 +20691,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "wldUqYMOqts",
@@ -20726,7 +20726,7 @@
         "sup:\\bannounce"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "hFG_d3wP_0s",
@@ -20753,7 +20753,7 @@
         "sup:\\bprize\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "KxkuxqY9Vr8",
@@ -20786,7 +20786,7 @@
         "sup:इनाम|विजेता"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "l3pgmolDm8E",
@@ -20811,7 +20811,7 @@
         "title:\\bjeeto\\b|\\bjeetiye\\b|\\bjitiye\\b|जीतो|जीतिए|जीतें"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "UOqwgWMXRvo",
@@ -20839,7 +20839,7 @@
         "sup:\\bwinners?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "94jRPfNA2Ng",
@@ -20866,7 +20866,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "a5uj8WUXCMU",
@@ -24481,6 +24481,10 @@
     "LabCDjAkRfk",
     "Qsqp6Co6kTw",
     "6SQde3ISoME",
-    "8pKXJ2e89oo"
+    "8pKXJ2e89oo",
+    "UYDOGO9Bhho",
+    "YNa-NQ9fgUM",
+    "-G3CZGKilpI",
+    "wxGSCo4AJhg"
   ]
 }
