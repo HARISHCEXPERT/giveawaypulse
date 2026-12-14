@@ -1,5 +1,5 @@
 {
-  "queryIndex": 25,
+  "queryIndex": 26,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -297,6 +297,33 @@
       "subs": 1030000,
       "category": "gaming",
       "addedAt": "2026-12-12T08:15:01.142Z"
+    },
+    "UCwMauD7qRqr_ZXUTqRGHOjg": {
+      "channelId": "UCwMauD7qRqr_ZXUTqRGHOjg",
+      "title": "Kill2Head",
+      "thumb": "https://yt3.ggpht.com/ytc/AIdro_lsVDQU-EbdRpZ1IKuAFeM0uadaX37wwSYQw5zPwCiXSg=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUwMauD7qRqr_ZXUTqRGHOjg",
+      "subs": 5480000,
+      "category": "gaming",
+      "addedAt": "2026-12-14T22:47:07.348Z"
+    },
+    "UCKs-fEz3MBhsFzSfY6utCkA": {
+      "channelId": "UCKs-fEz3MBhsFzSfY6utCkA",
+      "title": "PBH GAMER'S",
+      "thumb": "https://yt3.ggpht.com/I2N-gBsIUAlDCn6xwzecaySivgmykCEtm54SflhvSXBqkjt-HhveHj2RQUw_zUtcg-OooMjvWw=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUKs-fEz3MBhsFzSfY6utCkA",
+      "subs": 175000,
+      "category": "gaming",
+      "addedAt": "2026-12-14T22:47:07.349Z"
+    },
+    "UCKqp_AUGkRZV5hHfOr-Mtiw": {
+      "channelId": "UCKqp_AUGkRZV5hHfOr-Mtiw",
+      "title": "Pihu Plays",
+      "thumb": "https://yt3.ggpht.com/mSZl4ROlJ1d6qOFAGHg9JOcgFWFtZo_B1jQhzQ3fV5ktGF--OBB5PJ6oel80HcnYXDn4x3K4wg=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUKqp_AUGkRZV5hHfOr-Mtiw",
+      "subs": 67400,
+      "category": "gaming",
+      "addedAt": "2026-12-14T22:47:07.349Z"
     }
   }
 }
