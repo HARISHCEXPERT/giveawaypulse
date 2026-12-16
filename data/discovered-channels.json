@@ -1,5 +1,5 @@
 {
-  "queryIndex": 27,
+  "queryIndex": 28,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -324,6 +324,15 @@
       "subs": 67400,
       "category": "gaming",
       "addedAt": "2026-12-14T22:47:07.349Z"
+    },
+    "UCIfMka3q_tcPOYeiEZr3zjA": {
+      "channelId": "UCIfMka3q_tcPOYeiEZr3zjA",
+      "title": "Custom Adventurist",
+      "thumb": "https://yt3.ggpht.com/rBCxyU_xLW3gZa--vAHdHAdzja04tg7osoPHyBIV_pEeaz-ms41SnPTusO0nW4RmsyOq9JXO=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUIfMka3q_tcPOYeiEZr3zjA",
+      "subs": 579000,
+      "category": "tech",
+      "addedAt": "2026-12-16T08:05:09.969Z"
     }
   }
 }
