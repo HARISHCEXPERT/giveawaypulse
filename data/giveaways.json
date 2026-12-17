@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:46:11.330Z",
+  "updatedAt": "2026-12-17T23:39:58.723Z",
   "channelsTracked": 51,
   "items": [
     {
@@ -19649,7 +19649,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "XMt7Qw1SJFI",
@@ -19678,7 +19678,7 @@
         "sup:\\bprize\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "w1YAUC0P1Bw",
