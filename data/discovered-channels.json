@@ -1,5 +1,5 @@
 {
-  "queryIndex": 29,
+  "queryIndex": 30,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -333,6 +333,24 @@
       "subs": 579000,
       "category": "tech",
       "addedAt": "2026-12-16T08:05:09.969Z"
+    },
+    "UCNEjN2mNQAhyVpdXFDC8-wA": {
+      "channelId": "UCNEjN2mNQAhyVpdXFDC8-wA",
+      "title": "TOZO",
+      "thumb": "https://yt3.ggpht.com/_uXGt7LqYicjC3CSAcHrY0g6Hxio-jSXM3c7Zg58e0BMbIdgQeD8YzOlh2Kml4fu93Dy9G4S=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUNEjN2mNQAhyVpdXFDC8-wA",
+      "subs": 112000,
+      "category": "other",
+      "addedAt": "2026-12-17T00:57:45.601Z"
+    },
+    "UC2Y5122nH-UOZPrKgU7JA9Q": {
+      "channelId": "UC2Y5122nH-UOZPrKgU7JA9Q",
+      "title": "Tech Knight",
+      "thumb": "https://yt3.ggpht.com/c9GmPri8TnRMvxOhnGXY5XsYTk7_ToN34lmaFGDe-Toocw02wV6P8z330wRF7sPi9HYGoSQicZE=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UU2Y5122nH-UOZPrKgU7JA9Q",
+      "subs": 54900,
+      "category": "tech",
+      "addedAt": "2026-12-17T00:57:45.601Z"
     }
   }
 }
