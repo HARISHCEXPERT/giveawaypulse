@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:21:25.478Z",
+  "updatedAt": "2026-12-17T15:08:06.899Z",
   "channelsTracked": 51,
   "items": [
     {
@@ -19994,7 +19994,7 @@
         "sup:\\bwinners?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "7K-PrFk5THQ",
@@ -20018,7 +20018,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "Qm2FE5HH1QY",
@@ -20050,7 +20050,7 @@
         "sup:\\bprize\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "GJgFVj4-VVw",
@@ -20077,7 +20077,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "ZKiWjJtG394",
@@ -20103,7 +20103,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "K2GXzA2E4dQ",
@@ -20130,7 +20130,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "KeCZKhNd3e0",
@@ -20154,7 +20154,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "RwC47IiSwzY",
@@ -20180,7 +20180,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "UnjmMR6PT2Q",
@@ -20206,7 +20206,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "R3_8Q6FcJb0",
@@ -20245,7 +20245,7 @@
         "sup:इनाम|विजेता"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "mfmPW9wEAYU",
@@ -20278,7 +20278,7 @@
         "sup:\\bprize\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "e0AlBsOFNTA",
@@ -20303,7 +20303,7 @@
         "sup:\\bwinners?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "dAPnVcX8s8c",
@@ -20329,7 +20329,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "dhEL7SDwRWU",
@@ -29735,6 +29735,9 @@
     "XBJ_vBIQybw",
     "65Fg7feEPtk",
     "Zg7c2xG2tV0",
-    "vRWLtPkVn2U"
+    "vRWLtPkVn2U",
+    "T-bo6cdcU2E",
+    "j6wFmhUTqA0",
+    "AERHcXxbWf8"
   ]
 }
