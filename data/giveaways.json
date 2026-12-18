@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:39:58.723Z",
+  "updatedAt": "2026-12-18T05:29:49.810Z",
   "channelsTracked": 51,
   "items": [
     {
@@ -19534,7 +19534,7 @@
         "sup:\\bhow to (enter|participate)\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "NPHWVU5pkMI",
@@ -19558,7 +19558,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "fjxvraCm_X8",
@@ -19590,7 +19590,7 @@
         "desc:\\bfree\\s+(iphone|phone|mobile|laptop|ps5)\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "Ef1zA_2YCI0",
@@ -19622,7 +19622,7 @@
         "desc:\\bfree\\s+(iphone|phone|mobile|laptop|ps5)\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "1K3wcU4noSo",
@@ -29740,6 +29740,8 @@
     "j6wFmhUTqA0",
     "AERHcXxbWf8",
     "oTWuSvzioWM",
-    "eWpr7qU8hJs"
+    "eWpr7qU8hJs",
+    "gzr7AW5Nq-c",
+    "70IlZcUpxL8"
   ]
 }
