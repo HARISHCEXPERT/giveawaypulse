@@ -1,5 +1,5 @@
 {
-  "queryIndex": 33,
+  "queryIndex": 34,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -351,6 +351,24 @@
       "subs": 54900,
       "category": "tech",
       "addedAt": "2026-12-17T00:57:45.601Z"
+    },
+    "UCV22G9gbbj1w7sO6xpPCdOQ": {
+      "channelId": "UCV22G9gbbj1w7sO6xpPCdOQ",
+      "title": "Value Plus Retail - Trusted Electronics Store",
+      "thumb": "https://yt3.ggpht.com/N1BEyYU9bJZXK7inNLhfNGv9k2b4TMFElvz9DJMLnpm6ghbPPaAxnhpBhyyMN9w9eb-o6XS2jw=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUV22G9gbbj1w7sO6xpPCdOQ",
+      "subs": 190000,
+      "category": "tech",
+      "addedAt": "2026-12-19T14:15:30.739Z"
+    },
+    "UCxP9TJelgrj4ld2WyIuC3Yg": {
+      "channelId": "UCxP9TJelgrj4ld2WyIuC3Yg",
+      "title": "Lincoln Electric",
+      "thumb": "https://yt3.ggpht.com/IZt4FyiUQQMMSxj9xu5YjotsQzNuiIsWfZPnIeVWs5CZf2-mIoo3erb-2kiQAnoHbHnGtIUH=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUxP9TJelgrj4ld2WyIuC3Yg",
+      "subs": 82400,
+      "category": "other",
+      "addedAt": "2026-12-19T14:15:30.739Z"
     }
   }
 }
