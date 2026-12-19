@@ -1,5 +1,5 @@
 {
-  "queryIndex": 35,
+  "queryIndex": 36,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -369,6 +369,51 @@
       "subs": 82400,
       "category": "other",
       "addedAt": "2026-12-19T14:15:30.739Z"
+    },
+    "UClUk4a-JilVydkkqtZGNhGw": {
+      "channelId": "UClUk4a-JilVydkkqtZGNhGw",
+      "title": "Romeo Gaming",
+      "thumb": "https://yt3.ggpht.com/fzN24UVLIFSK2-yvB1x1nSjbZEPRPj39ilZeW4P3R9HvKsWp8HUjGVZgr2JqmnDRxVCFylznhQ=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUlUk4a-JilVydkkqtZGNhGw",
+      "subs": 395000,
+      "category": "gaming",
+      "addedAt": "2026-12-19T22:13:29.894Z"
+    },
+    "UC9FlFnlJd9eWDK6qI5CNhog": {
+      "channelId": "UC9FlFnlJd9eWDK6qI5CNhog",
+      "title": "Annigaming009 ",
+      "thumb": "https://yt3.ggpht.com/KhxMdzwxYKYk3azzVVa1GJ29JMYdYRyVql52W_9s_c4_jOhlK-SZqic80WlA9PK7GkFUz2DTIA=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UU9FlFnlJd9eWDK6qI5CNhog",
+      "subs": 171000,
+      "category": "gaming",
+      "addedAt": "2026-12-19T22:13:29.894Z"
+    },
+    "UCtivij1L0_K5GbzWW7SYgcg": {
+      "channelId": "UCtivij1L0_K5GbzWW7SYgcg",
+      "title": "RADHA GAMING 27",
+      "thumb": "https://yt3.ggpht.com/EUzsBdlvAnq4Bcxneeujd9PrKAyztDRXGE8LWuniCTFaZtV5zOYy4fkY6fbZH1Tbuhhvd4wFoo8=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUtivij1L0_K5GbzWW7SYgcg",
+      "subs": 122000,
+      "category": "gaming",
+      "addedAt": "2026-12-19T22:13:29.895Z"
+    },
+    "UCOCWUDmMyU8IRRW1RfgLaUA": {
+      "channelId": "UCOCWUDmMyU8IRRW1RfgLaUA",
+      "title": "PARTH GAMER",
+      "thumb": "https://yt3.ggpht.com/2v2Uu8AQAX5Wo8Y584dhM2Rt0H0o2fCmPRVI9JLY6qNMZgVlvJnCWVioAXDD2sqaoRF6h1M2XUI=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUOCWUDmMyU8IRRW1RfgLaUA",
+      "subs": 63700,
+      "category": "gaming",
+      "addedAt": "2026-12-19T22:13:29.896Z"
+    },
+    "UC3Ouo0w72FWGePn5r8JXtLA": {
+      "channelId": "UC3Ouo0w72FWGePn5r8JXtLA",
+      "title": "PRITU IS LIVE",
+      "thumb": "https://yt3.ggpht.com/x3FWu6in8bc09yTnVWcs5_T6gqiya-JQxRg_6R_zFrwC8ZJvgfHVr0VJLsE_Z0EWqdjC5QbYsg=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UU3Ouo0w72FWGePn5r8JXtLA",
+      "subs": 114000,
+      "category": "gaming",
+      "addedAt": "2026-12-19T22:13:29.897Z"
     }
   }
 }
