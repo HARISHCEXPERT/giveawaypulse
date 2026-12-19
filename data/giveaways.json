@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:04:24.242Z",
+  "updatedAt": "2026-12-19T01:22:00.920Z",
   "channelsTracked": 51,
   "items": [
     {
@@ -20803,7 +20803,7 @@
         "sup:\\bannounce"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "MDbfcKlAnEk",
@@ -20828,7 +20828,7 @@
         "sup:\\bwinners?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "XIKq8RPsDPI",
@@ -20853,7 +20853,7 @@
         "sup:\\bwinners?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "OeU5giIivVg",
@@ -20877,7 +20877,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "DSwAulrwdSc",
