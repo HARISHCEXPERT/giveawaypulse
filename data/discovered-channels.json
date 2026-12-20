@@ -1,5 +1,5 @@
 {
-  "queryIndex": 37,
+  "queryIndex": 38,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -414,6 +414,33 @@
       "subs": 114000,
       "category": "gaming",
       "addedAt": "2026-12-19T22:13:29.897Z"
+    },
+    "UCvMHaCbgr4bysDcZoswyA2w": {
+      "channelId": "UCvMHaCbgr4bysDcZoswyA2w",
+      "title": "@jjmobileWorld",
+      "thumb": "https://yt3.ggpht.com/7Tlf7sRp3wm6EIYdomcTIcAp_ACdtSLMHAQbnk_sSzQ5l3LHitqXQMwpzIA4Fqnfv7bQinUmTmU=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUvMHaCbgr4bysDcZoswyA2w",
+      "subs": 227000,
+      "category": "tech",
+      "addedAt": "2026-12-20T18:30:03.687Z"
+    },
+    "UCYhsa_sKlw9aAr6Co_oWEbw": {
+      "channelId": "UCYhsa_sKlw9aAr6Co_oWEbw",
+      "title": "Burga",
+      "thumb": "https://yt3.ggpht.com/T-yCTCQySOqZHtK6URSYBAasa0tD9mSASzhDzx1pEz8X8LvlhBaa9UzgqP1wIrKwb2nFmsWV8_4=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUYhsa_sKlw9aAr6Co_oWEbw",
+      "subs": 2680000,
+      "category": "tech",
+      "addedAt": "2026-12-20T18:30:03.689Z"
+    },
+    "UCbZE531y1hDgrd_-0BfkS7w": {
+      "channelId": "UCbZE531y1hDgrd_-0BfkS7w",
+      "title": "Tech Master Army ",
+      "thumb": "https://yt3.ggpht.com/SKXUBmZ33AFXl4led51ziCfe2WRPHUFwZu6p5MAMSVCFGQ3_wNv7o6boKqxKueLnb3X7cz5OWQ=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUbZE531y1hDgrd_-0BfkS7w",
+      "subs": 215000,
+      "category": "tech",
+      "addedAt": "2026-12-20T18:30:03.689Z"
     }
   }
 }
