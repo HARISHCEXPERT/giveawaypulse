@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:27:21.501Z",
+  "updatedAt": "2026-12-20T13:26:23.023Z",
   "channelsTracked": 58,
   "items": [
     {
@@ -22825,7 +22825,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "d_aGDwxXAnU",
@@ -22851,7 +22851,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "Xy7og6X4Q_U",
@@ -22881,7 +22881,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "-BQK8HWhIUY",
@@ -22913,7 +22913,7 @@
         "sup:\\bwinners?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "Hiv0-MLzM64",
@@ -22939,7 +22939,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "SXnzzYSW9Rw",
@@ -35290,6 +35290,9 @@
     "RaZXUBgUlxA",
     "AZOfPQQTrD4",
     "lLmt-g4XrRo",
-    "M4_1x-ZaoG8"
+    "M4_1x-ZaoG8",
+    "M7U27oDHItk",
+    "TfTysEag2Lc",
+    "a7k9ZwfM4WA"
   ]
 }
