@@ -1,5 +1,5 @@
 {
-  "queryIndex": 39,
+  "queryIndex": 40,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -441,6 +441,24 @@
       "subs": 215000,
       "category": "tech",
       "addedAt": "2026-12-20T18:30:03.689Z"
+    },
+    "UC3HxHh_jezfVCcXNCyDJHOQ": {
+      "channelId": "UC3HxHh_jezfVCcXNCyDJHOQ",
+      "title": "Người Chơi Đồ",
+      "thumb": "https://yt3.ggpht.com/RVwl9wjCZBcTaMv12JcKX2rCnIRZ6ywdgrnJuLSCvqPM1u3Cbqruh6GrN6yaO4wSSCuo-t9Cn3Q=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UU3HxHh_jezfVCcXNCyDJHOQ",
+      "subs": 133000,
+      "category": "other",
+      "addedAt": "2026-12-21T02:12:49.649Z"
+    },
+    "UC-pznwpRTZn7Lfx53BRQv0g": {
+      "channelId": "UC-pznwpRTZn7Lfx53BRQv0g",
+      "title": "Epomaker Keyboard",
+      "thumb": "https://yt3.ggpht.com/J5qcH2oqwLkcmLjSvTOYl5z6Uigp9_79jzaUNZM_hd3RIhkUmBA_gx6YN6ujAffvcH9I7Fbl=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UU-pznwpRTZn7Lfx53BRQv0g",
+      "subs": 82200,
+      "category": "other",
+      "addedAt": "2026-12-21T02:12:49.649Z"
     }
   }
 }
