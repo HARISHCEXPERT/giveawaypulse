@@ -1,5 +1,5 @@
 {
-  "queryIndex": 40,
+  "queryIndex": 41,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -459,6 +459,15 @@
       "subs": 82200,
       "category": "other",
       "addedAt": "2026-12-21T02:12:49.649Z"
+    },
+    "UCElIyyGYwsgq2hC5VZS5C3w": {
+      "channelId": "UCElIyyGYwsgq2hC5VZS5C3w",
+      "title": "MBBS Avadh",
+      "thumb": "https://yt3.ggpht.com/kKR002-K7HN1kmiMQ7uzH2XKJmsFJUpy8s42WvfVeVBxEZXdsTmoeLfGMeoED9ZVzW5VfNrLg0M=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUElIyyGYwsgq2hC5VZS5C3w",
+      "subs": 61400,
+      "category": "other",
+      "addedAt": "2026-12-22T08:59:56.648Z"
     }
   }
 }
