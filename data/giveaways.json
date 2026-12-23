@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T10:13:19.286Z",
+  "updatedAt": "2026-12-23T17:24:49.427Z",
   "channelsTracked": 65,
   "items": [
     {
@@ -26398,7 +26398,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "lfMBqZr7Y90",
@@ -26428,7 +26428,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "CGZFHmrzV0A",
@@ -26455,7 +26455,7 @@
         "title:\\bjeeto\\b|\\bjeetiye\\b|\\bjitiye\\b|जीतो|जीतिए|जीतें"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "eL8HUZdtRGo",
@@ -26479,7 +26479,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "8ynFjMarpDM",
@@ -26509,7 +26509,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "Gh2YiS5l4Qg",
@@ -26533,7 +26533,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "Nyh1Nv-ZlYE",
@@ -26563,7 +26563,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "hlMZJiVS5tU",
@@ -26595,7 +26595,7 @@
         "desc:\\bfree\\s+(iphone|phone|mobile|laptop|ps5)\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "iQ6UNbWJXzE",
@@ -41723,6 +41723,13 @@
     "1TiEpLgP6BY",
     "m_fdcLPuYgE",
     "soeblV5CJ-8",
-    "6Qhqalx0diQ"
+    "6Qhqalx0diQ",
+    "kpC_dm-rqNE",
+    "hw57FyS2US8",
+    "2nLo9s29xkg",
+    "gKzTqqHcSUM",
+    "WiyvoP4Kj00",
+    "aLYZ1gfU5xA",
+    "DpFY4hkvu90"
   ]
 }
