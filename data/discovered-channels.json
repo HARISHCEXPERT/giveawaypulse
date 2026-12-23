@@ -1,5 +1,5 @@
 {
-  "queryIndex": 43,
+  "queryIndex": 44,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -468,6 +468,15 @@
       "subs": 61400,
       "category": "other",
       "addedAt": "2026-12-22T08:59:56.648Z"
+    },
+    "UCV8Bij9TTRODbw4AiWimY3w": {
+      "channelId": "UCV8Bij9TTRODbw4AiWimY3w",
+      "title": "XORT BIPLAB ",
+      "thumb": "https://yt3.ggpht.com/i6-FRjMXG50uD2fjDWZxFkg3kFCnuDOhgDESF491OXpsA_TGMVFnLD41x5zopQpmNvgUeHFCrA=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUV8Bij9TTRODbw4AiWimY3w",
+      "subs": 112000,
+      "category": "other",
+      "addedAt": "2026-12-23T02:28:09.505Z"
     }
   }
 }
