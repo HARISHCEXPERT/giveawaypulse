@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:24:49.427Z",
+  "updatedAt": "2026-12-23T23:03:06.234Z",
   "channelsTracked": 65,
   "items": [
     {
@@ -1642,7 +1642,7 @@
         "sup:\\bannounce"
       ],
       "notified": false,
-      "status": "active"
+      "status": "ended"
     },
     {
       "videoId": "GSuRbKC9E4c",
@@ -25520,7 +25520,7 @@
         "sup:\\bwinners?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "ended"
     },
     {
       "videoId": "i8zY4IavUWI",
@@ -26178,7 +26178,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "0aceENrI_tQ",
@@ -26202,7 +26202,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "txAmkB5ndAo",
@@ -26232,7 +26232,7 @@
         "title:\\bjeeto\\b|\\bjeetiye\\b|\\bjitiye\\b|जीतो|जीतिए|जीतें"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "qq7_y01zDxQ",
@@ -26265,7 +26265,7 @@
         "sup:\\bprize\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "xIqiaCpWTMY",
@@ -26295,7 +26295,7 @@
         "sup:\\bprize\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "8LJtD4IAsI4",
@@ -26322,7 +26322,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "gjbNmKTHcO8",
@@ -26346,7 +26346,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "DXP6baLjqFA",
@@ -26372,7 +26372,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "Cr5-3b3C9uU",
