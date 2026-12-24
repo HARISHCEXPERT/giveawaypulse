@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:03:06.234Z",
+  "updatedAt": "2026-12-24T03:21:03.145Z",
   "channelsTracked": 65,
   "items": [
     {
@@ -26056,7 +26056,7 @@
         "sup:\\bwinners?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "oHYbeQ_6DZo",
@@ -26081,7 +26081,7 @@
         "sup:\\bwinners?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "ZD1EqQZ2_mA",
@@ -26105,7 +26105,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "VzsHG-jGXyE",
@@ -26129,7 +26129,7 @@
         "title:गिवअवे|गिववे|गिव अवे"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "25buaC82im8",
@@ -26154,7 +26154,7 @@
         "title:\\bjeeto\\b|\\bjeetiye\\b|\\bjitiye\\b|जीतो|जीतिए|जीतें"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "JddtGjzRjes",
