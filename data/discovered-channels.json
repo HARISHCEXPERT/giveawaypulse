@@ -1,5 +1,5 @@
 {
-  "queryIndex": 47,
+  "queryIndex": 48,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -549,6 +549,33 @@
       "subs": 62600,
       "category": "gaming",
       "addedAt": "2026-12-24T18:49:27.923Z"
+    },
+    "UCCiGY0qGJ6ArOh8FpwgmxJQ": {
+      "channelId": "UCCiGY0qGJ6ArOh8FpwgmxJQ",
+      "title": "ryan",
+      "thumb": "https://yt3.ggpht.com/NllxevCfOjNsPYLrjcwV7eXI4Frm0QvWW1MenE0BoHzHWI88K8fKsbyVIFuu31vUV8-XrPTd=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUCiGY0qGJ6ArOh8FpwgmxJQ",
+      "subs": 95700,
+      "category": "tech",
+      "addedAt": "2026-12-26T00:06:24.646Z"
+    },
+    "UCOM38bKFwSWdkFMWHG5yiHw": {
+      "channelId": "UCOM38bKFwSWdkFMWHG5yiHw",
+      "title": "Super RC",
+      "thumb": "https://yt3.ggpht.com/ytc/AIdro_kLbfJgy1xMoQZRmHGYfYRGcE1S7-NUWUZPBqyXJ6qABkM=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUOM38bKFwSWdkFMWHG5yiHw",
+      "subs": 71900,
+      "category": "tech",
+      "addedAt": "2026-12-26T00:06:24.646Z"
+    },
+    "UCRkJPJvf6j_K9Rbq0N-7tYw": {
+      "channelId": "UCRkJPJvf6j_K9Rbq0N-7tYw",
+      "title": "Dolly KK",
+      "thumb": "https://yt3.ggpht.com/NWM6OfvG3iWFKKF08KwGJphg5m9hbz9-xl0cnPH0fVquqpJaECGMh9zemrWKqjcq5NtSJXJpy1A=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UURkJPJvf6j_K9Rbq0N-7tYw",
+      "subs": 65000,
+      "category": "other",
+      "addedAt": "2026-12-26T00:06:24.647Z"
     }
   }
 }
