@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T18:11:42.901Z",
+  "updatedAt": "2026-12-26T21:56:02.578Z",
   "channelsTracked": 76,
   "items": [
     {
@@ -27291,7 +27291,7 @@
         "title:\\bfree\\s+(iphone|phone|mobile|laptop|ps5)\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "5gBbg5hj40I",
@@ -27321,7 +27321,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "eEADiZGm44Y",
@@ -27346,7 +27346,7 @@
         "sup:\\bprize\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "52yYoEup_Wc",
