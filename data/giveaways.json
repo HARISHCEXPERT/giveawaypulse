@@ -1,7 +1,584 @@
 {
-  "updatedAt": "2026-12-27T08:54:58.556Z",
+  "updatedAt": "2026-12-27T16:17:22.546Z",
   "channelsTracked": 76,
   "items": [
+    {
+      "videoId": "e8EtTzA6-MQ",
+      "url": "https://www.youtube.com/watch?v=e8EtTzA6-MQ",
+      "title": "BGMI LIVE giveaway | APEX ASHU IS BACK 🔥 | Hindi Gaming\nHashtags: #ApexAshu #BGMILive #GamingLive",
+      "channel": "Apex Ashu",
+      "channelId": "UCHG2tyttwidVVVNopIuzQWQ",
+      "channelThumb": "https://yt3.ggpht.com/0MFDnPd9rRPtyS24LH7sHNxA0lCMdVEbFTWELL4tygDXnanqRW--YwXEiWpfeVjFfWVsnirAVg=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 77,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/e8EtTzA6-MQ/hqdefault.jpg",
+      "publishedAt": "2026-12-27T15:41:16Z",
+      "endDate": null,
+      "howTo": [],
+      "isShort": false,
+      "score": 4,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "D9DAMAU2uKU",
+      "url": "https://www.youtube.com/watch?v=D9DAMAU2uKU",
+      "title": "NEW SEASON| RANK PUSH  | BGMI LIVE| CUSTOM GIVEAWAY|4.5 UPDATE GAMELAY",
+      "channel": "Oliver GG Live",
+      "channelId": "UCshtv-_aGCOZuBCcbBviw5g",
+      "channelThumb": "https://yt3.ggpht.com/1tbJCAF0B7NyIXrlgZHSgtM9ujEl74naIIyTKZQjmH-FPKpY-nxeR73xN6uIyrQp4OEOTgEFSWo=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 83500,
+      "verifiedChannel": true,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/D9DAMAU2uKU/hqdefault.jpg?v=6b31307e",
+      "publishedAt": "2026-12-27T15:36:30Z",
+      "endDate": null,
+      "howTo": [],
+      "isShort": false,
+      "score": 4,
+      "confidence": "high",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "QP3nFFv1wzo",
+      "url": "https://www.youtube.com/watch?v=QP3nFFv1wzo",
+      "title": "LIVE FREE FIRE CUSTOM ROOM || FF LIVE REDEEM CODE GIVEAWAY🎁 #FREEFIRE #FFLIVE #CLASSYFF #scoutop",
+      "channel": "Annigaming009 ",
+      "channelId": "UC9FlFnlJd9eWDK6qI5CNhog",
+      "channelThumb": "https://yt3.ggpht.com/KhxMdzwxYKYk3azzVVa1GJ29JMYdYRyVql52W_9s_c4_jOhlK-SZqic80WlA9PK7GkFUz2DTIA=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 171000,
+      "verifiedChannel": true,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/QP3nFFv1wzo/hqdefault.jpg?v=6b31283f",
+      "publishedAt": "2026-12-27T15:01:08Z",
+      "endDate": null,
+      "howTo": [
+        "🔴LIVE FREE FIRE CUSTOM ROOM || FF LIVE REDEEM GIVEAWAY 🎁 #freefire #redeemcode #fflive #girlgamer #scoutarmy #classyff #raiff",
+        "🎁 Daily redeem code giveaway hota hai!",
+        "free fire live redeem code giveaway",
+        "free fire live custom giveaway",
+        "free fire live team code giveaway"
+      ],
+      "isShort": false,
+      "score": 4,
+      "confidence": "high",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "WbbKfhpOM9g",
+      "url": "https://www.youtube.com/watch?v=WbbKfhpOM9g",
+      "title": "🔴 GTA 6 PS5 GIVEAWAY LIVE! 😱 Win a PlayStation 5 | Hindi Live Stream | Mumbai Gamer Raunax",
+      "channel": "Mumbai Gamer Raunax",
+      "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
+      "channelThumb": "https://yt3.ggpht.com/ytc/AIdro_lmi-Xk9SSx8cCzsBfKur6HlWDJ2MvO1ToMPfr7Ujnu8_E=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 478000,
+      "verifiedChannel": true,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/WbbKfhpOM9g/hqdefault.jpg",
+      "publishedAt": "2026-12-27T13:40:42Z",
+      "endDate": null,
+      "howTo": [
+        "🔥 GTA 6 PS5 GIVEAWAY – WE ARE LIVE! 🔥",
+        "We're talking GTA 6, gaming, PS5 and an exciting PlayStation 5 GIVEAWAY! 🎮",
+        "🏆 PS5 GIVEAWAY – PARTICIPATE NOW!",
+        "- 🏆 PS5 Giveaway participation details",
+        "HOW TO PARTICIPATE:"
+      ],
+      "isShort": false,
+      "score": 12,
+      "confidence": "high",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b",
+        "title:\\bwin\\s+(a|an|this|free|the)\\b",
+        "sup:\\bwinners?\\b",
+        "sup:\\bparticipate\\b",
+        "sup:\\bhow to (enter|participate)\\b",
+        "sup:\\bannounce"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "jBEKBmr1GEE",
+      "url": "https://www.youtube.com/watch?v=jBEKBmr1GEE",
+      "title": "LIVE 🔴 Immortal to Radiant Grind| Chamber Main | Hindi  !giveaway !tip #valorantindia #verticallive",
+      "channel": "iDropFrags",
+      "channelId": "UCOuHq_iVWiKyWyoxiaNvS7w",
+      "channelThumb": "https://yt3.ggpht.com/6wGITEywqkc5r_pVGz3IlOEy6-pRVvS_rc1XFyM5UWayaRafJkRf8XuUJEfBcwKzN_vLQxpHjUI=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 2510,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/jBEKBmr1GEE/hqdefault.jpg?v=6b311543",
+      "publishedAt": "2026-12-27T13:40:16Z",
+      "endDate": null,
+      "howTo": [],
+      "isShort": false,
+      "score": 4,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "eDd7S0vX75U",
+      "url": "https://www.youtube.com/watch?v=eDd7S0vX75U",
+      "title": "🔴 FREE REDEEM CODE GIVEAWAY | FREE FIRE LIVE |   😈 #shorts #freefire #shortslive #fflive #shortfeed",
+      "channel": "SHIV BOSS YT ",
+      "channelId": "UCorzs5sexuYapK_aZk8VwGw",
+      "channelThumb": "https://yt3.ggpht.com/dTEtdLCiUoBRIduGO06GGCZ77CBdrME7BVw-cF7S1QORejwX_zWECOC5qDib5JkEW-TNWoZ-pg=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 1030000,
+      "verifiedChannel": true,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/eDd7S0vX75U/hqdefault.jpg?v=6b3112ab",
+      "publishedAt": "2026-12-27T13:29:15Z",
+      "endDate": null,
+      "howTo": [
+        "🎮 **FREE FIRE LIVE GIVEAWAY 🎁**",
+        "Get ready for an exciting Free Fire LIVE Giveaway! 🔥",
+        "🎁 **GIVEAWAY PRIZES:**",
+        "🔥 Exclusive Bundle Giveaway",
+        "📌 **GIVEAWAY RULES:**"
+      ],
+      "isShort": false,
+      "score": 7,
+      "confidence": "high",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b",
+        "desc:\\bwin\\s+(a|an|this|free|the)\\b",
+        "sup:\\bannounce"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "zdf1s125DUQ",
+      "url": "https://www.youtube.com/watch?v=zdf1s125DUQ",
+      "title": "FREE FIRE LIVE GIVEAWAY CUSTOM ROOM 😀 FF LIVE GIVEAWAY 😎 #shortsfeed #freefirelive #live",
+      "channel": "AS SHADOW GAMING ",
+      "channelId": "UCHWPzQntiv-mJcbemwsjMgg",
+      "channelThumb": "https://yt3.ggpht.com/PaSwDsjl63FpRlA6G-h8WTXzXlOuHCpWd8Wjkdbrb257SxxcDUh1Wyahyz4C4gzOyXslrqTfvQ=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 130000,
+      "verifiedChannel": true,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/zdf1s125DUQ/hqdefault.jpg",
+      "publishedAt": "2026-12-27T12:59:40Z",
+      "endDate": null,
+      "howTo": [
+        "FREE FIRE LIVE GIVEAWAY CUSTOM ROOM 😀 FF LIVE GIVEAWAY 😎 #shortsfeed #freefirelive #live"
+      ],
+      "isShort": false,
+      "score": 4,
+      "confidence": "high",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "ID8Ik3ASAm8",
+      "url": "https://www.youtube.com/watch?v=ID8Ik3ASAm8",
+      "title": "🔴 2600 DIAMONDS GIVEAWAY TOURNAMENT | FREE FIRE LIVE | SHIV BOSS YT |",
+      "channel": "SHIV BOSS YT ",
+      "channelId": "UCorzs5sexuYapK_aZk8VwGw",
+      "channelThumb": "https://yt3.ggpht.com/dTEtdLCiUoBRIduGO06GGCZ77CBdrME7BVw-cF7S1QORejwX_zWECOC5qDib5JkEW-TNWoZ-pg=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 1030000,
+      "verifiedChannel": true,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/ID8Ik3ASAm8/hqdefault.jpg?v=6b3108f3",
+      "publishedAt": "2026-12-27T12:47:44Z",
+      "endDate": null,
+      "howTo": [
+        "🎮 **FREE FIRE LIVE GIVEAWAY 🎁**",
+        "Get ready for an exciting Free Fire LIVE Giveaway! 🔥",
+        "🎁 **GIVEAWAY PRIZES:**",
+        "🔥 Exclusive Bundle Giveaway",
+        "📌 **GIVEAWAY RULES:**"
+      ],
+      "isShort": false,
+      "score": 7,
+      "confidence": "high",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b",
+        "desc:\\bwin\\s+(a|an|this|free|the)\\b",
+        "sup:\\bannounce"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "RGY_xEIeDw8",
+      "url": "https://www.youtube.com/watch?v=RGY_xEIeDw8",
+      "title": "🔴 FREE REDEEM CODE GIVEAWAY | FREE FIRE LIVE |   😈 #shorts #freefire #shortslive #fflive #shortfeed",
+      "channel": "SHIV BOSS YT ",
+      "channelId": "UCorzs5sexuYapK_aZk8VwGw",
+      "channelThumb": "https://yt3.ggpht.com/dTEtdLCiUoBRIduGO06GGCZ77CBdrME7BVw-cF7S1QORejwX_zWECOC5qDib5JkEW-TNWoZ-pg=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 1030000,
+      "verifiedChannel": true,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/RGY_xEIeDw8/hqdefault.jpg?v=6b3108a3",
+      "publishedAt": "2026-12-27T12:46:27Z",
+      "endDate": null,
+      "howTo": [
+        "🎮 **FREE FIRE LIVE GIVEAWAY 🎁**",
+        "Get ready for an exciting Free Fire LIVE Giveaway! 🔥",
+        "🎁 **GIVEAWAY PRIZES:**",
+        "🔥 Exclusive Bundle Giveaway",
+        "📌 **GIVEAWAY RULES:**"
+      ],
+      "isShort": false,
+      "score": 7,
+      "confidence": "high",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b",
+        "desc:\\bwin\\s+(a|an|this|free|the)\\b",
+        "sup:\\bannounce"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "lf71QSGn0bc",
+      "url": "https://www.youtube.com/watch?v=lf71QSGn0bc",
+      "title": "Who Rang Moti’s Bell? | Devgarh Part 3 | Hindi 3D Cartoon + Giveaway",
+      "channel": "Maple Cartoon Studio",
+      "channelId": "UCa2V38GIsh6w_uvagqOLMRg",
+      "channelThumb": "https://yt3.ggpht.com/219EYNQkeAvL7CFBSMvlgWzMC3WN-LDZy2iljYX5SRg7nO527Y2kWnvUmKS3r8vWJ93RFvMy3Ik=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 1380,
+      "verifiedChannel": false,
+      "category": "other",
+      "thumb": "https://i.ytimg.com/vi/lf71QSGn0bc/hqdefault.jpg",
+      "publishedAt": "2026-12-27T12:31:53Z",
+      "endDate": null,
+      "howTo": [
+        "How to enter",
+        "3. Leave a comment below.",
+        "We’ll announce the winners here on Friday, 1 January 2027.",
+        "3:47 A thank-you and giveaway",
+        "4:03 How to enter"
+      ],
+      "isShort": false,
+      "score": 8,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b",
+        "sup:\\bwinners?\\b",
+        "sup:\\bhow to (enter|participate)\\b",
+        "sup:\\bcomment\\b.*\\b(below|karo|kare|kijiye)\\b",
+        "sup:\\bannounce"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "WGE72mjoOvQ",
+      "url": "https://www.youtube.com/watch?v=WGE72mjoOvQ",
+      "title": "🎁 5-Day Paheli Quiz Challenge Begins! | Gift Card Giveaway | Hindi Quiz LIVE",
+      "channel": "NT FANS STUDIO",
+      "channelId": "UChiux8cI_ZWgW4VxXTdfDgw",
+      "channelThumb": "https://yt3.ggpht.com/KAg1hrSth2ClEtbIhP_AxIGesSlSqBf7xFJOIRpQmWj3iV_h1fiRfni_7O5wC1Vvqkosy_PnfQ=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 114,
+      "verifiedChannel": false,
+      "category": "other",
+      "thumb": "https://i.ytimg.com/vi/WGE72mjoOvQ/hqdefault.jpg?v=6b310511",
+      "publishedAt": "2026-12-27T12:31:11Z",
+      "endDate": null,
+      "howTo": [
+        "🎁 **5-DAY PAHELI QUIZ CHALLENGE | NEW YEAR GIFT CARD GIVEAWAY**",
+        "🎁 **GIFT CARD GIVEAWAY**",
+        "एक lucky winner को मिलेगा 1 Gift Card:",
+        "Amazon / Flipkart / Myntra (एक gift card – final brand and value will be announced).",
+        "🏆 **WINNER ANNOUNCEMENT**"
+      ],
+      "isShort": false,
+      "score": 10,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b",
+        "desc:\\blucky\\s+winners?\\b",
+        "sup:\\bwinners?\\b",
+        "sup:\\bparticipate\\b",
+        "sup:\\bannounce",
+        "sup:\\bprize\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "kLAdFAwxpuk",
+      "url": "https://www.youtube.com/watch?v=kLAdFAwxpuk",
+      "title": "🔴 LIVE | Genshin Impact Hindi Gameplay | Chill & Exploration | 500 subscribe welkin giveaway's..",
+      "channel": "YanshFix",
+      "channelId": "UCV2HP7ufD0BOmpXdnFttMAg",
+      "channelThumb": "https://yt3.ggpht.com/hR67-o0clDpslTfUbvARvGakfUY2sNoRPGm5gBhlzFy40WSmGSONMHBTHa7IOdSc9VneyP4K=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 55,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/kLAdFAwxpuk/hqdefault.jpg?v=6b310332",
+      "publishedAt": "2026-12-27T12:23:14Z",
+      "endDate": null,
+      "howTo": [],
+      "isShort": false,
+      "score": 4,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "gdtlS7RIPsM",
+      "url": "https://www.youtube.com/watch?v=gdtlS7RIPsM",
+      "title": "FREE FIRE LIVE GIVEAWAY CUSTOM ROOM 😀 FF LIVE GIVEAWAY 😎 #shortsfeed #freefirelive #live",
+      "channel": "AS SHADOW GAMING ",
+      "channelId": "UCHWPzQntiv-mJcbemwsjMgg",
+      "channelThumb": "https://yt3.ggpht.com/PaSwDsjl63FpRlA6G-h8WTXzXlOuHCpWd8Wjkdbrb257SxxcDUh1Wyahyz4C4gzOyXslrqTfvQ=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 130000,
+      "verifiedChannel": true,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/gdtlS7RIPsM/hqdefault.jpg?v=6b30fe9f",
+      "publishedAt": "2026-12-27T12:03:43Z",
+      "endDate": null,
+      "howTo": [
+        "FREE FIRE LIVE GIVEAWAY CUSTOM ROOM 😀 FF LIVE GIVEAWAY 😎 #shortsfeed #freefirelive #live"
+      ],
+      "isShort": false,
+      "score": 4,
+      "confidence": "high",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "faPuWVlF7rQ",
+      "url": "https://www.youtube.com/watch?v=faPuWVlF7rQ",
+      "title": "FREE FIRE LIVE 😎 1v1 GUILD TEST | TEAM CODE GIVEAWAY | #freefirelive #gyangaming #shortsfeed",
+      "channel": "Am Flash Gamer",
+      "channelId": "UClPO0D1fjaIGMkBSyaXY8ig",
+      "channelThumb": "https://yt3.ggpht.com/MXCrHwvtskkl0RGxJCCDXclwewzG1DVoeQDKFWg-X24EDpcnkG3VpivVEQM0N0Ax2oixx42PA1w=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 1390000,
+      "verifiedChannel": true,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/faPuWVlF7rQ/hqdefault.jpg?v=6b30f6a0",
+      "publishedAt": "2026-12-27T11:29:36Z",
+      "endDate": null,
+      "howTo": [
+        "FREE FIRE LIVE 😎 1v1 GUILD TEST | TEAM CODE GIVEAWAY | #freefirelive #gyangaming #shortsfeed",
+        "free fire live giveaway"
+      ],
+      "isShort": false,
+      "score": 4,
+      "confidence": "high",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "3eUKJztmlso",
+      "url": "https://www.youtube.com/watch?v=3eUKJztmlso",
+      "title": "🔥 SHERU BHAI BUNDLE जीतने का मौका! BIG GIVEAWAY 😍 #giveaway #sheru #sherubhai #freefireindia #gift",
+      "channel": "SHIV BOSS YT ",
+      "channelId": "UCorzs5sexuYapK_aZk8VwGw",
+      "channelThumb": "https://yt3.ggpht.com/dTEtdLCiUoBRIduGO06GGCZ77CBdrME7BVw-cF7S1QORejwX_zWECOC5qDib5JkEW-TNWoZ-pg=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 1030000,
+      "verifiedChannel": true,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/3eUKJztmlso/hqdefault.jpg",
+      "publishedAt": "2026-12-27T11:22:06Z",
+      "endDate": null,
+      "howTo": [
+        "🔥 SHERU BHAI BUNDLE BIG GIVEAWAY! 🎁😍",
+        "जी हाँ भाई! इस Giveaway में एक Lucky Winner को मिलने वाला है SHERU BHAI BUNDLE बिल्कुल FREE! 😱🔥",
+        "🎁 GIVEAWAY RULES:",
+        "🏆 1 LUCKY WINNER",
+        "📢 Winner की घोषणा अगली वीडियो या Live Stream में की जाएगी।"
+      ],
+      "isShort": true,
+      "score": 7,
+      "confidence": "high",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b",
+        "desc:\\blucky\\s+winners?\\b",
+        "sup:\\bwinners?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "rnRMykvNX30",
+      "url": "https://www.youtube.com/watch?v=rnRMykvNX30",
+      "title": "FREE FIRE LIVE GIVEAWAY CUSTOM ROOM 😀 FF LIVE GIVEAWAY 😎 #shortsfeed #freefirelive #live",
+      "channel": "AS SHADOW GAMING ",
+      "channelId": "UCHWPzQntiv-mJcbemwsjMgg",
+      "channelThumb": "https://yt3.ggpht.com/PaSwDsjl63FpRlA6G-h8WTXzXlOuHCpWd8Wjkdbrb257SxxcDUh1Wyahyz4C4gzOyXslrqTfvQ=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 130000,
+      "verifiedChannel": true,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/rnRMykvNX30/hqdefault.jpg",
+      "publishedAt": "2026-12-27T11:08:13Z",
+      "endDate": null,
+      "howTo": [
+        "FREE FIRE LIVE GIVEAWAY CUSTOM ROOM 😀 FF LIVE GIVEAWAY 😎 #shortsfeed #freefirelive #live",
+        "giveaway custom",
+        "free fire live giveaway",
+        "giveaway custom live",
+        "free fire giveaway live"
+      ],
+      "isShort": false,
+      "score": 4,
+      "confidence": "high",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "B4FJcuj-3BQ",
+      "url": "https://www.youtube.com/watch?v=B4FJcuj-3BQ",
+      "title": "🔴FREE FIRE GIRL LIVE 😍 GUILD TEST || REDEEM CODE GIVEAWAY || DAY 2133 #radhagaming27 #freefirelive",
+      "channel": "RADHA GAMING 27",
+      "channelId": "UCtivij1L0_K5GbzWW7SYgcg",
+      "channelThumb": "https://yt3.ggpht.com/EUzsBdlvAnq4Bcxneeujd9PrKAyztDRXGE8LWuniCTFaZtV5zOYy4fkY6fbZH1Tbuhhvd4wFoo8=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 122000,
+      "verifiedChannel": true,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/B4FJcuj-3BQ/hqdefault.jpg?v=6b30ecb7",
+      "publishedAt": "2026-12-27T10:46:08Z",
+      "endDate": null,
+      "howTo": [
+        "🔴FREE FIRE GIRL LIVE 😍 GUILD TEST || REDEEM CODE GIVEAWAY || DAY 2133 #radhagaming27 #freefirelive",
+        "#giveaway",
+        "GIRL LIVE STREAM AND GIVEAWAY"
+      ],
+      "isShort": false,
+      "score": 4,
+      "confidence": "high",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "73ZBIXzbUnU",
+      "url": "https://www.youtube.com/watch?v=73ZBIXzbUnU",
+      "title": "🔴PihuPlays live now || Giveaway Customs + Reactions  || Freefire Max #fflive #customs #PihuPlays448",
+      "channel": "Pihu Plays",
+      "channelId": "UCKqp_AUGkRZV5hHfOr-Mtiw",
+      "channelThumb": "https://yt3.ggpht.com/mSZl4ROlJ1d6qOFAGHg9JOcgFWFtZo_B1jQhzQ3fV5ktGF--OBB5PJ6oel80HcnYXDn4x3K4wg=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 67400,
+      "verifiedChannel": true,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/73ZBIXzbUnU/hqdefault.jpg?v=6b30e278",
+      "publishedAt": "2026-12-27T10:03:23Z",
+      "endDate": null,
+      "howTo": [
+        "🔴 PihuPlays LIVE NOW 🔥 | 🎁 Giveaway Customs + Funny Reactions + Non-Stop Free Fire MAX Action!",
+        "If you love Free Fire MAX, custom rooms, Clash Squad, Battle Royale, giveaways, and entertaining reactions, you're in the right place!",
+        "🎯 Hashtags #FreeFireMAX #FFLive #FreeFireLive #CustomRoom #Giveaway #GirlGamer #GamingLive #PihuPlays #FreeFireIndia #LiveStream #FreeFire"
+      ],
+      "isShort": false,
+      "score": 4,
+      "confidence": "high",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "QH3fMeOXFzA",
+      "url": "https://www.youtube.com/watch?v=QH3fMeOXFzA",
+      "title": "🔴 FREE FIRE LIVE HINDI | CS RANK PUSH GRANDMASTER | TEAM CODE GIVEAWAY",
+      "channel": "Its Jiren Live",
+      "channelId": "UCEg8vq5d8QQeuYvhiKyfAPg",
+      "channelThumb": "https://yt3.ggpht.com/7mX_qhukXOvL7eQAzBPan0ZZcDTZ600gP2ySeAP46e1X-9IGN86c-BC8aCgr4Yk_bWsZqGJx2A=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 8750,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/QH3fMeOXFzA/hqdefault.jpg?v=6b30d3d8",
+      "publishedAt": "2026-12-27T09:01:09Z",
+      "endDate": null,
+      "howTo": [],
+      "isShort": false,
+      "score": 4,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "t6SaDIwyazs",
+      "url": "https://www.youtube.com/watch?v=t6SaDIwyazs",
+      "title": "FREE FIRE LIVE GIVEAWAY CUSTOM ROOM 😀 FF LIVE GIVEAWAY 😎 #shortsfeed #freefirelive #live",
+      "channel": "AS SHADOW GAMING ",
+      "channelId": "UCHWPzQntiv-mJcbemwsjMgg",
+      "channelThumb": "https://yt3.ggpht.com/PaSwDsjl63FpRlA6G-h8WTXzXlOuHCpWd8Wjkdbrb257SxxcDUh1Wyahyz4C4gzOyXslrqTfvQ=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 130000,
+      "verifiedChannel": true,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/t6SaDIwyazs/hqdefault.jpg?v=6b30d24e",
+      "publishedAt": "2026-12-27T08:54:38Z",
+      "endDate": null,
+      "howTo": [
+        "FREE FIRE LIVE GIVEAWAY CUSTOM ROOM 😀 FF LIVE GIVEAWAY 😎 #shortsfeed #freefirelive #live",
+        "giveaway custom",
+        "free fire live giveaway",
+        "giveaway custom live",
+        "free fire giveaway live"
+      ],
+      "isShort": false,
+      "score": 4,
+      "confidence": "high",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
     {
       "videoId": "O34PSkU7Aog",
       "url": "https://www.youtube.com/watch?v=O34PSkU7Aog",
@@ -32,6 +609,30 @@
       "status": "active"
     },
     {
+      "videoId": "6QSmAPrDTkk",
+      "url": "https://www.youtube.com/watch?v=6QSmAPrDTkk",
+      "title": "🔴 FREE FIRE LIVE HINDI | CS RANK PUSH GRANDMASTER | TEAM CODE GIVEAWAY",
+      "channel": "Its Jiren Live",
+      "channelId": "UCEg8vq5d8QQeuYvhiKyfAPg",
+      "channelThumb": "https://yt3.ggpht.com/7mX_qhukXOvL7eQAzBPan0ZZcDTZ600gP2ySeAP46e1X-9IGN86c-BC8aCgr4Yk_bWsZqGJx2A=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 8750,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/6QSmAPrDTkk/hqdefault.jpg?v=6b30c028",
+      "publishedAt": "2026-12-27T07:37:06Z",
+      "endDate": null,
+      "howTo": [],
+      "isShort": false,
+      "score": 4,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
       "videoId": "ubt6st-k4B8",
       "url": "https://www.youtube.com/watch?v=ubt6st-k4B8",
       "title": "🔴LIVE FREE FIRE CUSTOM ROOM||FF LIVE REDEEM CODE GIVEAWAY🎁#FREEFIRE #FFLIVE #CLASSSYFF #GIRLGAMER",
@@ -54,6 +655,38 @@
       "resultVideo": false,
       "hits": [
         "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "nFzDhBcYFTM",
+      "url": "https://www.youtube.com/watch?v=nFzDhBcYFTM",
+      "title": "जूस वाली Machine का बाप! 😱 अंत में ₹500 GIVEAWAY 🎁 #shorts",
+      "channel": "Udyog 3D",
+      "channelId": "UCot_uMXC5vO8aWCdnD90PcQ",
+      "channelThumb": "https://yt3.ggpht.com/P6KUeUhqY-dQhZTbxDSzKE6Epq6OLGl3lGWJFORUBDR2JLXh7GNpC9deSMN7uUNz73LOS4ZTKA=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 20,
+      "verifiedChannel": false,
+      "category": "other",
+      "thumb": "https://i.ytimg.com/vi/nFzDhBcYFTM/hqdefault.jpg",
+      "publishedAt": "2026-12-27T06:57:30Z",
+      "endDate": null,
+      "howTo": [
+        "🎁 10K GIVEAWAY: Udyog 3D के 10,000 subscribers पूरे होते ही, 10 lucky winners को मिलेगा ₹500 का Amazon voucher (हर winner को एक)। हिस्सा लेने के लिए: 👍 LIKE + 💬 COMMENT + 🚀 SHARE",
+        "GIVEAWAY के नियम",
+        "2. Entry के लिए इस Short को like और share कीजिए, और एक comment लिखिए। आखिरी तारीख, 10,000 subscribers पूरे होने पर channel की giveaway video में बताई जाएगी।",
+        "4. 10 winners, comment करने वालों में से lucky draw से चुने जाएंगे। Comment का जवाब सही है या गलत, इससे draw पर असर नहीं पड़ता। सभी videos मिलाकर कुल 10 winners हैं।",
+        "5. Winners के नाम इसी channel पर बताए जाएंगे। हम कभी OTP, password, bank details या पैसे नहीं मांगेंगे।"
+      ],
+      "isShort": true,
+      "score": 7,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b",
+        "desc:\\blucky\\s+winners?\\b",
+        "sup:\\bwinners?\\b"
       ],
       "notified": false,
       "status": "active"
@@ -115,6 +748,33 @@
       "resultVideo": false,
       "hits": [
         "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "FlixcIou7h0",
+      "url": "https://www.youtube.com/watch?v=FlixcIou7h0",
+      "title": "🔴 FREE FIRE LIVE: GIVEAWAY ROOM ONLY! (Hindi ) #shortlive #freefire #freefirelive",
+      "channel": "THE CM GAMING",
+      "channelId": "UCgW9JpF8w26LI8CL8P6m5gg",
+      "channelThumb": "https://yt3.ggpht.com/dnAcpLToBw2A2SCoEUhSTW1M2hrjr1SZ8GeoUt_lFbjNQYaQn4EIl7yksfB54ZkYCUZ7Ip1b=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 847,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/FlixcIou7h0/hqdefault.jpg",
+      "publishedAt": "2026-12-27T06:10:32Z",
+      "endDate": null,
+      "howTo": [
+        "👇 Comment your favorite Free Fire bundle below!"
+      ],
+      "isShort": false,
+      "score": 5,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b",
+        "sup:\\bcomment\\b.*\\b(below|karo|kare|kijiye)\\b"
       ],
       "notified": false,
       "status": "active"
@@ -257,6 +917,32 @@
       "resultVideo": false,
       "hits": [
         "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "UqJXBA95sDE",
+      "url": "https://www.youtube.com/watch?v=UqJXBA95sDE",
+      "title": "1M व्यूज = ₹1,00,000 इनाम! 🔥 ये गिवअवे मिस मत करना! #shorts",
+      "channel": "ANLUCKY AI",
+      "channelId": "UC6Soym115aLfK7JFh7tB9dA",
+      "channelThumb": "https://yt3.ggpht.com/M3JHstm8L-kzEJEVVY1wCz9tBZhmqnNf7_mTd9B9DMtj-DRWM05Zi6if7DmpeM5cyObJ4VpJAsI=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 1,
+      "verifiedChannel": false,
+      "category": "other",
+      "thumb": "https://i.ytimg.com/vi/UqJXBA95sDE/hqdefault.jpg",
+      "publishedAt": "2026-12-27T04:58:40Z",
+      "endDate": null,
+      "howTo": [],
+      "isShort": true,
+      "score": 7,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "desc:\\bgive\\s?-?aways?\\b",
+        "title:गिवअवे|गिववे|गिव अवे",
+        "sup:इनाम|विजेता"
       ],
       "notified": false,
       "status": "active"
@@ -514,6 +1200,30 @@
       "status": "active"
     },
     {
+      "videoId": "9JhBr29wRZs",
+      "url": "https://www.youtube.com/watch?v=9JhBr29wRZs",
+      "title": "LIVE 🔴 Immortal to Radiant Grind| Chamber Main | Hindi  !giveaway !tip #valorantindia #verticallive",
+      "channel": "iDropFrags",
+      "channelId": "UCOuHq_iVWiKyWyoxiaNvS7w",
+      "channelThumb": "https://yt3.ggpht.com/6wGITEywqkc5r_pVGz3IlOEy6-pRVvS_rc1XFyM5UWayaRafJkRf8XuUJEfBcwKzN_vLQxpHjUI=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 2510,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/9JhBr29wRZs/hqdefault.jpg",
+      "publishedAt": "2026-12-26T19:36:22Z",
+      "endDate": null,
+      "howTo": [],
+      "isShort": false,
+      "score": 4,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
       "videoId": "ByXIihJtRMk",
       "url": "https://www.youtube.com/watch?v=ByXIihJtRMk",
       "title": "🔴FREE FIRE GIRL LIVE 😍 GUILD TEST || REDEEM CODE GIVEAWAY || DAY 2132 #radhagaming27 #freefirelive",
@@ -618,6 +1328,30 @@
       "isShort": false,
       "score": 4,
       "confidence": "high",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "XqXbm2SBv6Y",
+      "url": "https://www.youtube.com/watch?v=XqXbm2SBv6Y",
+      "title": "🔴 FREE FIRE LIVE HINDI | CS RANK PUSH GRANDMASTER | TEAM CODE GIVEAWAY",
+      "channel": "Its Jiren Live",
+      "channelId": "UCEg8vq5d8QQeuYvhiKyfAPg",
+      "channelThumb": "https://yt3.ggpht.com/7mX_qhukXOvL7eQAzBPan0ZZcDTZ600gP2ySeAP46e1X-9IGN86c-BC8aCgr4Yk_bWsZqGJx2A=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 8750,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/XqXbm2SBv6Y/hqdefault.jpg",
+      "publishedAt": "2026-12-26T16:47:44Z",
+      "endDate": null,
+      "howTo": [],
+      "isShort": false,
+      "score": 4,
+      "confidence": "review",
       "resultVideo": false,
       "hits": [
         "title:\\bgive\\s?-?aways?\\b"
@@ -1021,6 +1755,30 @@
       "status": "active"
     },
     {
+      "videoId": "QrW2iSiL718",
+      "url": "https://www.youtube.com/watch?v=QrW2iSiL718",
+      "title": "AppleMC Mein FREE LEGEND KIT Giveaway! 🔥 Jaldi Join Karein | Minecraft Hindi",
+      "channel": "Satyam Gamer9565",
+      "channelId": "UCSfmE0jJwYv13WRQdNn5DwA",
+      "channelThumb": "https://yt3.ggpht.com/o-AEfi2bUNNWm0yMbZYs2qtnK-fuhfvWS9_3sunpriNXPPA70Affz_EsyPt-jKTotZgvbDqbUw=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 1,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/QrW2iSiL718/hqdefault.jpg",
+      "publishedAt": "2026-12-26T10:58:09Z",
+      "endDate": null,
+      "howTo": [],
+      "isShort": true,
+      "score": 4,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
       "videoId": "xZ_Zn_o2z8w",
       "url": "https://www.youtube.com/watch?v=xZ_Zn_o2z8w",
       "title": "Giveaway Earbuds 😱",
@@ -1043,6 +1801,36 @@
       ],
       "notified": false,
       "status": "active"
+    },
+    {
+      "videoId": "R5giaz8tGWk",
+      "url": "https://www.youtube.com/watch?v=R5giaz8tGWk",
+      "title": "Epic Mystery Game 10 Reveal LIVE 🔴 GTA 6 Gameplay + Christmas Giveaway | Hindi",
+      "channel": "BROSTATION",
+      "channelId": "UCBi169-bQ3C-xnXl-8E6JKQ",
+      "channelThumb": "https://yt3.ggpht.com/IycO0iU6i_TtTZmD6TSL0KinulBeLyPl5qCsmNDbXgDN_9jKBhLkjHxuuIsXKliAJFaBGF9ijw=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 12200,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/R5giaz8tGWk/hqdefault.jpg",
+      "publishedAt": "2026-12-26T10:21:03Z",
+      "endDate": "2026-12-26T18:29:00.000Z",
+      "howTo": [
+        "Epic Games Mystery Game 10 ka LIVE reveal aaj raat 9:30 PM IST! Saath mein GTA 6 PS5 gameplay aur Christmas giveaway 🎁",
+        "• Live Christmas giveaway – prize aur rules stream par",
+        "Giveaway is free to enter. YouTube is not a sponsor of this giveaway.",
+        "#brostation  #ps5  #ad  #giveaway"
+      ],
+      "isShort": false,
+      "score": 5,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b",
+        "sup:\\bprize\\b"
+      ],
+      "notified": false,
+      "status": "ended"
     },
     {
       "videoId": "6nQaGeTLbZI",
@@ -1253,6 +2041,30 @@
       "status": "active"
     },
     {
+      "videoId": "X1MBm8QK79Y",
+      "url": "https://www.youtube.com/watch?v=X1MBm8QK79Y",
+      "title": "LIVE 🔴 Immortal to Radiant Grind| Chamber Main | Hindi  !giveaway !tip #valorantindia #verticallive",
+      "channel": "iDropFrags",
+      "channelId": "UCOuHq_iVWiKyWyoxiaNvS7w",
+      "channelThumb": "https://yt3.ggpht.com/6wGITEywqkc5r_pVGz3IlOEy6-pRVvS_rc1XFyM5UWayaRafJkRf8XuUJEfBcwKzN_vLQxpHjUI=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 2510,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/X1MBm8QK79Y/hqdefault.jpg",
+      "publishedAt": "2026-12-26T07:21:38Z",
+      "endDate": null,
+      "howTo": [],
+      "isShort": false,
+      "score": 4,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
       "videoId": "d7P8EN0v9hE",
       "url": "https://www.youtube.com/watch?v=d7P8EN0v9hE",
       "title": "LIVE FREE FIRE COSTOM ROOM || FF LIVE REDEEM CODE & DIAMOND GIVEAWAY #freefire #fflive #gyangaming",
@@ -1314,6 +2126,30 @@
       "status": "active"
     },
     {
+      "videoId": "Fq_D0PPx22U",
+      "url": "https://www.youtube.com/watch?v=Fq_D0PPx22U",
+      "title": "LIVE 🔴 Immortal to Radiant Grind| Chamber Main | Hindi  !giveaway !tip #valorantindia #verticallive",
+      "channel": "iDropFrags",
+      "channelId": "UCOuHq_iVWiKyWyoxiaNvS7w",
+      "channelThumb": "https://yt3.ggpht.com/6wGITEywqkc5r_pVGz3IlOEy6-pRVvS_rc1XFyM5UWayaRafJkRf8XuUJEfBcwKzN_vLQxpHjUI=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 2510,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/Fq_D0PPx22U/hqdefault.jpg",
+      "publishedAt": "2026-12-26T06:39:52Z",
+      "endDate": null,
+      "howTo": [],
+      "isShort": false,
+      "score": 4,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
       "videoId": "-CeZFGazTiw",
       "url": "https://www.youtube.com/watch?v=-CeZFGazTiw",
       "title": "BGMI LIVE CUSTOM ROOM | UC GIVEAWAY |POOJA GAMING IS LIVE🔴",
@@ -1361,6 +2197,35 @@
       "resultVideo": false,
       "hits": [
         "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "77errMxG_bI",
+      "url": "https://www.youtube.com/watch?v=77errMxG_bI",
+      "title": "बड़ा Giveaway! 2000 Diamond जीतने का मौका🤑💥🤑",
+      "channel": "aayush Gemar",
+      "channelId": "UCJiRIlwOYUZpC_GAXDnRRhw",
+      "channelThumb": "https://yt3.ggpht.com/8_-N9s8SiPxEflU1GAHYffRIBro2j_ZrL6kGx6EWBI3pVEdLxKcnAskom9GD-z-wMYEyRLODJxA=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 81,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/77errMxG_bI/hqdefault.jpg",
+      "publishedAt": "2026-12-26T05:14:09Z",
+      "endDate": null,
+      "howTo": [
+        "giveaway, hindi giveaway, free giveaway, giveaway video, giveaway contest, win free stuff, how to win giveaway, giveaway rules, youtube giveaway, reels giveaway, shorts giveaway, गिवअवे, फ्री गिवअवे,"
+      ],
+      "isShort": true,
+      "score": 10,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b",
+        "desc:गिवअवे|गिववे|गिव अवे",
+        "desc:\\bwin\\s+(a|an|this|free|the)\\b",
+        "desc:\\bcontest\\b"
       ],
       "notified": false,
       "status": "active"
@@ -1454,6 +2319,33 @@
       "status": "active"
     },
     {
+      "videoId": "1K4FGgvMjXQ",
+      "url": "https://www.youtube.com/watch?v=1K4FGgvMjXQ",
+      "title": "🎁 Surprise iPhone 17 Pro Max Giveaway Winner #funny #hindi #cartoon #animation #smartphone #automobi",
+      "channel": "mosim ahhmad 0927",
+      "channelId": "UCZ89ssz88AxMzzKOWMNwFiw",
+      "channelThumb": "https://yt3.ggpht.com/4I8sXR0_9We-oG-75ORjcLgl2YGspojUnCpHSQnYZL7-Y4SevMjnu4Xhr8omQLY7sDRa67TrUQ=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 3,
+      "verifiedChannel": false,
+      "category": "tech",
+      "thumb": "https://i.ytimg.com/vi/1K4FGgvMjXQ/hqdefault.jpg",
+      "publishedAt": "2026-12-26T03:22:15Z",
+      "endDate": null,
+      "howTo": [],
+      "isShort": true,
+      "score": 8,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b",
+        "desc:\\bcontest\\b",
+        "sup:\\bwinners?\\b",
+        "sup:\\bprize\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
       "videoId": "aB_ZNLPrhm4",
       "url": "https://www.youtube.com/watch?v=aB_ZNLPrhm4",
       "title": "Glacier Giveaway On 400K | 64 influencer Showdown Matches |PUBG MOBILE FLASH",
@@ -1473,6 +2365,62 @@
       "resultVideo": false,
       "hits": [
         "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "PPzgQ8N3wUo",
+      "url": "https://www.youtube.com/watch?v=PPzgQ8N3wUo",
+      "title": "🔴Christmas Special RP GIVEAWAY | T1 Grind Scrims | BGMI Live Casting Hindi",
+      "channel": "GODLHARSHLive",
+      "channelId": "UC19bg1Ve9vvImR7TQn8ovuw",
+      "channelThumb": "https://yt3.ggpht.com/xL-z36udSaTCkfDIA5ZpEv7AcoY9iuI-IWJ3gfl6QONqkLEXmo9ZQiz2dYcTOO4XLLgHeoKY=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 8860,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/PPzgQ8N3wUo/hqdefault.jpg",
+      "publishedAt": "2026-12-26T00:29:10Z",
+      "endDate": null,
+      "howTo": [],
+      "isShort": false,
+      "score": 4,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "AlQtdBdkO-M",
+      "url": "https://www.youtube.com/watch?v=AlQtdBdkO-M",
+      "title": "🔴 #bgmi  FIRST TIME! 🎮 | #codm  LATER TODAY! 🔥 | INDIAN STREAMER | HINDI |",
+      "channel": "Aurex ",
+      "channelId": "UCcMwXvuFn5x0oIIUFhViCpw",
+      "channelThumb": "https://yt3.ggpht.com/gfWCCv3_NbUarJ2oOa5zGtj6BMo94LtMveel_okLD775Jno3mN7WKd8aBz0oluJh-wXDqx6O=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 332,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/AlQtdBdkO-M/hqdefault.jpg",
+      "publishedAt": "2026-12-26T00:05:23Z",
+      "endDate": null,
+      "howTo": [
+        "BATTLE PASS GIVEAWAY AT  350 SUBSCRIBES",
+        "📌If we reach 500 SUBSCRIBERS before the end of this year, I’ll give away 5 BATTLE PASSES! 😭❤️",
+        "🎁 Battle Pass Giveaway Rules",
+        "3. Join our Discord Community for giveaway updates and announcements.",
+        "5. Winners will be selected randomly during or after the livestream."
+      ],
+      "isShort": false,
+      "score": 4,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "desc:\\bgive\\s?-?aways?\\b",
+        "sup:\\bwinners?\\b",
+        "sup:\\bannounce"
       ],
       "notified": false,
       "status": "active"
@@ -1534,6 +2482,30 @@
       "status": "active"
     },
     {
+      "videoId": "QQ7SRuuX96U",
+      "url": "https://www.youtube.com/watch?v=QQ7SRuuX96U",
+      "title": "🔴 FREE FIRE LIVE HINDI | CS RANK PUSH GRANDMASTER | TEAM CODE GIVEAWAY",
+      "channel": "Its Jiren Live",
+      "channelId": "UCEg8vq5d8QQeuYvhiKyfAPg",
+      "channelThumb": "https://yt3.ggpht.com/7mX_qhukXOvL7eQAzBPan0ZZcDTZ600gP2ySeAP46e1X-9IGN86c-BC8aCgr4Yk_bWsZqGJx2A=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 8750,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/QQ7SRuuX96U/hqdefault.jpg",
+      "publishedAt": "2026-12-25T21:57:08Z",
+      "endDate": null,
+      "howTo": [],
+      "isShort": false,
+      "score": 4,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
       "videoId": "qWVILNCbRqk",
       "url": "https://www.youtube.com/watch?v=qWVILNCbRqk",
       "title": "🔴 FREE REDEEM CODE GIVEAWAY | FREE FIRE LIVE |   😈 #shorts #freefire #shortslive #fflive #shortfeed",
@@ -1561,6 +2533,35 @@
         "title:\\bgive\\s?-?aways?\\b",
         "desc:\\bwin\\s+(a|an|this|free|the)\\b",
         "sup:\\bannounce"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "UwzBvfehnYk",
+      "url": "https://www.youtube.com/watch?v=UwzBvfehnYk",
+      "title": "FREE FIRE LIVE + GIVEAWAY | JADU IS LIVE  | RALI 🔴 | हिंदी LIVE",
+      "channel": "Rali",
+      "channelId": "UCSuuDTfsSIBEvXpu3rbOVdQ",
+      "channelThumb": "https://yt3.ggpht.com/ON8OWiw7Aq0LErLkzU2eehl7ao17ntTjLJiwdCCkP0bEggirASwB4-nxGAgxCpXiq6WNNKgTAg=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 23800,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/UwzBvfehnYk/hqdefault.jpg",
+      "publishedAt": "2026-12-25T21:39:40Z",
+      "endDate": null,
+      "howTo": [
+        "आज JADU लेकर आया है धमाकेदार Free Fire MAX LIVE STREAM! 🔥 शानदार Gameplay के साथ होगा SPECIAL GIVEAWAY! 🎁",
+        "🎁 SPECIAL GIVEAWAY",
+        "🎁 Giveaway की जानकारी के लिए LIVE CHAT देखते रहें।",
+        "#FreeFire #FreeFireMAX #Giveaway #FreeFireLive #JADU #RALI #GamingLive"
+      ],
+      "isShort": false,
+      "score": 4,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
       "status": "active"
@@ -1707,6 +2708,36 @@
       "status": "active"
     },
     {
+      "videoId": "pmmism_a_K0",
+      "url": "https://www.youtube.com/watch?v=pmmism_a_K0",
+      "title": "🔴 REAL GIVEAWAY LIVE 🔥 आज होगा BIG GIVEAWAY 😱 सबको मिलेगा मौका ❤️ | VIP RDX Gamer #giveaway #live",
+      "channel": "VIP RDX Gamer ",
+      "channelId": "UCzS5bhKXwJyFa9KverfmpMw",
+      "channelThumb": "https://yt3.ggpht.com/Y-INkFHSPkcQn2im8oOkEGwlJlyAXl26S2uqDUaQUkUFBJofHGV96GmUsOf2uEdcrROe8pdBxAA=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 2410,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/pmmism_a_K0/hqdefault.jpg",
+      "publishedAt": "2026-12-25T19:35:39Z",
+      "endDate": null,
+      "howTo": [
+        "🎁 आज होगा REAL BIG GIVEAWAY!",
+        "😱 Giveaway में हिस्सा लेने का मौका!",
+        "अगर आप भी Giveaway में हिस्सा लेना चाहते हो तो:",
+        "✅ Giveaway के लिए बताई गई Instructions Follow करो।",
+        "#Giveaway #LiveGiveaway #VIPRDXGamer #GamingLive #RealGiveaway"
+      ],
+      "isShort": false,
+      "score": 4,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
       "videoId": "WgW4-LqN-BM",
       "url": "https://www.youtube.com/watch?v=WgW4-LqN-BM",
       "title": "🔥 FREE LG PHONE GIVEAWAY LIVE! | MEGA OFFER 🔥",
@@ -1761,6 +2792,63 @@
       "hits": [
         "title:\\bgive\\s?-?aways?\\b",
         "sup:\\bparticipate\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "l7wCaqT2O0k",
+      "url": "https://www.youtube.com/watch?v=l7wCaqT2O0k",
+      "title": "🔴 RDR2 Christmas LIVE 🔥 Full Hindi Masti + 1000 VP Giveaway #shorts",
+      "channel": "FLUID IS LIVE",
+      "channelId": "UCwUJJWGC5M1BujJPIuwcNXQ",
+      "channelThumb": "https://yt3.ggpht.com/GbguWksYDGG4f9JK__2z3yziU6qQHkUxNT8gcVM_14imBrIZsFLkp0WHY4elMxPhEwm4uul2Cw=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 6200,
+      "verifiedChannel": false,
+      "category": "other",
+      "thumb": "https://i.ytimg.com/vi/l7wCaqT2O0k/hqdefault.jpg",
+      "publishedAt": "2026-12-25T19:21:46Z",
+      "endDate": null,
+      "howTo": [
+        "Merry Christmas 2026! 🎄🔥 Aaj Red Dead Redemption 2 (RDR2) Christmas Special LIVE in Hindi — Snowy Mountains, Wild West Hindi Masti, Nonstop Action, aur saath mein chal raha hai 1000 VP Giveaway aur",
+        "🎁 1000 VP GIVEAWAY RULES:",
+        "3. Discord join karein aur apna YouTube account link rakhein taaki winner verify ho sake!",
+        "Note: The 1000 VP giveaway is a community giveaway hosted by Fluid is Live and is not affiliated with or sponsored by YouTube or Rockstar Games."
+      ],
+      "isShort": false,
+      "score": 5,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b",
+        "sup:\\bwinners?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "Nz3KrO-U5zQ",
+      "url": "https://www.youtube.com/watch?v=Nz3KrO-U5zQ",
+      "title": "🔴 FREE FIRE LIVE: GIVEAWAY ROOM ONLY! (Hindi ) #shortlive #freefire #freefirelive",
+      "channel": "THE CM GAMING",
+      "channelId": "UCgW9JpF8w26LI8CL8P6m5gg",
+      "channelThumb": "https://yt3.ggpht.com/dnAcpLToBw2A2SCoEUhSTW1M2hrjr1SZ8GeoUt_lFbjNQYaQn4EIl7yksfB54ZkYCUZ7Ip1b=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 847,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/Nz3KrO-U5zQ/hqdefault.jpg",
+      "publishedAt": "2026-12-25T19:12:57Z",
+      "endDate": null,
+      "howTo": [
+        "👇 Comment your favorite Free Fire bundle below!"
+      ],
+      "isShort": false,
+      "score": 5,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b",
+        "sup:\\bcomment\\b.*\\b(below|karo|kare|kijiye)\\b"
       ],
       "notified": false,
       "status": "active"
@@ -1848,6 +2936,36 @@
       "status": "active"
     },
     {
+      "videoId": "G1H219eP7tw",
+      "url": "https://www.youtube.com/watch?v=G1H219eP7tw",
+      "title": "🔴 FREE FIRE LIVE GIVEAWAY 🎁 CUSTOM ROOM + TEAM CODE | HINDI FF LIVE INDIA",
+      "channel": "Harshuu",
+      "channelId": "UCi_1G9kPS2Gr2WCrxiE9eeA",
+      "channelThumb": "https://yt3.ggpht.com/ZV32Ya1dpJWjDN9rfnjBERnZOlHjRucqD0HP91kdF6bI5n87eyHCTEC_ETw1XwFasijvc5Un=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 9,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/G1H219eP7tw/hqdefault.jpg",
+      "publishedAt": "2026-12-25T18:19:38Z",
+      "endDate": null,
+      "howTo": [
+        "🔴 FREE FIRE LIVE GIVEAWAY 🎁 CUSTOM ROOM + TEAM CODE | HINDI FF LIVE INDIA",
+        "free fire live giveaway",
+        "live giveaway free fire",
+        "free fire giveaway live",
+        "giveaway free fire live"
+      ],
+      "isShort": false,
+      "score": 4,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
       "videoId": "xELjKyTSfno",
       "url": "https://www.youtube.com/watch?v=xELjKyTSfno",
       "title": "🔴LIVE FREE FIRE CUSTOM ROOM || FF LIVE REDEEM CODE GIVEAWAY🎁 #FreeFire #FFLive #scoutop #scoutarmy",
@@ -1903,6 +3021,33 @@
         "title:\\bgive\\s?-?aways?\\b",
         "desc:\\bwin\\s+(a|an|this|free|the)\\b",
         "sup:\\bannounce"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "wY19znGuyJk",
+      "url": "https://www.youtube.com/watch?v=wY19znGuyJk",
+      "title": "🔴 FREE FIRE LIVE: GIVEAWAY ROOM ONLY! (Hindi ) #shortlive #freefire #freefirelive",
+      "channel": "THE CM GAMING",
+      "channelId": "UCgW9JpF8w26LI8CL8P6m5gg",
+      "channelThumb": "https://yt3.ggpht.com/dnAcpLToBw2A2SCoEUhSTW1M2hrjr1SZ8GeoUt_lFbjNQYaQn4EIl7yksfB54ZkYCUZ7Ip1b=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 847,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/wY19znGuyJk/hqdefault.jpg",
+      "publishedAt": "2026-12-25T15:47:52Z",
+      "endDate": null,
+      "howTo": [
+        "👇 Comment your favorite Free Fire bundle below!"
+      ],
+      "isShort": false,
+      "score": 5,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b",
+        "sup:\\bcomment\\b.*\\b(below|karo|kare|kijiye)\\b"
       ],
       "notified": false,
       "status": "active"
@@ -1991,6 +3136,30 @@
       "status": "active"
     },
     {
+      "videoId": "lnw0-FWRs0E",
+      "url": "https://www.youtube.com/watch?v=lnw0-FWRs0E",
+      "title": "🔥GIVEAWAY: Killing Floor 1 Definitive Edition Drawing Ya Games LIVESTREAM *HINDI 🎨💬",
+      "channel": "InkingToad",
+      "channelId": "UCLGiOTV4aVAn8LkRIBRQVWw",
+      "channelThumb": "https://yt3.ggpht.com/YzZc6wC9CIgmu4KR7kj-48DHPPRDmpWNwKAQbhjRqxJd__-VZtJ7bIOONbBh8iy_XY77z4KBLw=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 6,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/lnw0-FWRs0E/hqdefault.jpg",
+      "publishedAt": "2026-12-25T14:27:31Z",
+      "endDate": null,
+      "howTo": [],
+      "isShort": false,
+      "score": 4,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
       "videoId": "PFUTltiKWjw",
       "url": "https://www.youtube.com/watch?v=PFUTltiKWjw",
       "title": "FREE iPHONE 13 LIVE GIVEAWAY! 😱🍎 | YOUTUBE LIVE LUCKY DRAW — ABHI JOIN KARO & JEETO! 🔥🎁",
@@ -2048,6 +3217,36 @@
         "desc:\\bgive\\s?-?aways?\\b",
         "desc:\\bwin\\s+(a|an|this|free|the)\\b",
         "sup:\\bparticipate\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "hOkwEYkrvig",
+      "url": "https://www.youtube.com/watch?v=hOkwEYkrvig",
+      "title": "🔴 FREE FIRE LIVE GIVEAWAY 🎁 CUSTOM ROOM + TEAM CODE | HINDI FF LIVE INDIA",
+      "channel": "Hyper Harshuu",
+      "channelId": "UCdfDh5iKy1OEhFvFNhMBAJw",
+      "channelThumb": "https://yt3.ggpht.com/yj0lKNtwsfBQdarnAD5TlAUbf0vru1h5RB-eHpMt30tlD7OQE761R_nGpNInaxTAgqCY_Drye88=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 2130,
+      "verifiedChannel": false,
+      "category": "gaming",
+      "thumb": "https://i.ytimg.com/vi/hOkwEYkrvig/hqdefault.jpg",
+      "publishedAt": "2026-12-25T13:56:45Z",
+      "endDate": null,
+      "howTo": [
+        "🔴 FREE FIRE LIVE GIVEAWAY 🎁 CUSTOM ROOM + TEAM CODE | HINDI FF LIVE INDIA",
+        "free fire live giveaway",
+        "live giveaway free fire",
+        "free fire giveaway live",
+        "giveaway free fire live"
+      ],
+      "isShort": false,
+      "score": 4,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
       "status": "active"
@@ -2559,6 +3758,63 @@
       "resultVideo": false,
       "hits": [
         "title:\\bjeeto\\b|\\bjeetiye\\b|\\bjitiye\\b|जीतो|जीतिए|जीतें"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "pcMpYW4wiGc",
+      "url": "https://www.youtube.com/watch?v=pcMpYW4wiGc",
+      "title": "Wheel Ne Naam Chun Liya! 😱 Main Character Kaun? | Hindi Horror Story 3D",
+      "channel": "Kahani Reel 3D",
+      "channelId": "UCJ4T7Ay3tce957JlUBOLRdQ",
+      "channelThumb": "https://yt3.ggpht.com/metfEhnqFhYW4JmyjZrZ0YSksgNGBL_19Qy_aNij2QKdyWTZk9T0xKKtge6vmQOkcKgM4j2q7g=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 2,
+      "verifiedChannel": false,
+      "category": "other",
+      "thumb": "https://i.ytimg.com/vi/pcMpYW4wiGc/hqdefault.jpg",
+      "publishedAt": "2026-12-25T08:10:05Z",
+      "endDate": null,
+      "howTo": [
+        "Hamari agli Hindi horror series ka main character lucky draw se chun liya gaya! Winner Instagram ki 17 sahi entries mein se random chuna gaya, sabka chance barabar tha.",
+        "Tum bhi hamari agli kahani mein aana chahte ho? Subscribe karo aur comment karo: hero, bhoot ya villain? Jin 10 comments par sabse zyada likes honge, wo agle wheel mein jayenge.",
+        "Entry free, sirf 18+. Character tabhi banega jab winner haan bolega. Hum kisi se paise, password ya OTP nahi maangte. YouTube is giveaway ka sponsor nahi hai."
+      ],
+      "isShort": true,
+      "score": 5,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "desc:\\bgive\\s?-?aways?\\b",
+        "sup:\\bwinners?\\b",
+        "sup:\\bcomment\\b.*\\b(below|karo|kare|kijiye)\\b",
+        "sup:\\bsubscribe\\b.*\\b(and|aur|&)\\b.*\\b(comment|like)\\b"
+      ],
+      "notified": false,
+      "status": "active"
+    },
+    {
+      "videoId": "kne2CSd2Meo",
+      "url": "https://www.youtube.com/watch?v=kne2CSd2Meo",
+      "title": "1M व्यूज = ₹1,00,000 इनाम! 🔥 ये गिवअवे मिस मत करना! #shorts",
+      "channel": "ANLUCKY AI",
+      "channelId": "UC6Soym115aLfK7JFh7tB9dA",
+      "channelThumb": "https://yt3.ggpht.com/M3JHstm8L-kzEJEVVY1wCz9tBZhmqnNf7_mTd9B9DMtj-DRWM05Zi6if7DmpeM5cyObJ4VpJAsI=s88-c-k-c0x00ffffff-no-rj",
+      "subs": 1,
+      "verifiedChannel": false,
+      "category": "other",
+      "thumb": "https://i.ytimg.com/vi/kne2CSd2Meo/hqdefault.jpg",
+      "publishedAt": "2026-12-25T06:43:55Z",
+      "endDate": null,
+      "howTo": [],
+      "isShort": true,
+      "score": 7,
+      "confidence": "review",
+      "resultVideo": false,
+      "hits": [
+        "desc:\\bgive\\s?-?aways?\\b",
+        "title:गिवअवे|गिववे|गिव अवे",
+        "sup:इनाम|विजेता"
       ],
       "notified": false,
       "status": "active"
@@ -27954,7 +29210,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "Q4cjdpN6vFI",
@@ -27984,7 +29240,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "ctHm_RJ3aoQ",
@@ -28010,7 +29266,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "xY8NHTu9lUk",
@@ -28040,7 +29296,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "PmoOOjC_cJk",
@@ -28070,7 +29326,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "yuKvnsmOFwo",
@@ -28100,7 +29356,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "JfWyaCzsxq4",
@@ -28132,7 +29388,7 @@
         "sup:\\bprize\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "0F3r3QZA77c",
@@ -28162,7 +29418,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "etYlfgaNoMY",
@@ -48484,6 +49740,83 @@
     "N1TGwU1qX84",
     "be9r251JqMU",
     "94UGgL1Jwsc",
-    "ozE1_Uftsdc"
+    "ozE1_Uftsdc",
+    "2HZBOUin4ZA",
+    "qCC0FGGCEQM",
+    "dlCbecm89xE",
+    "4BaSRrGa5Mo",
+    "HK7ZGVl6sxc",
+    "faPuWVlF7rQ",
+    "ID8Ik3ASAm8",
+    "eDd7S0vX75U",
+    "RGY_xEIeDw8",
+    "3eUKJztmlso",
+    "WbbKfhpOM9g",
+    "E5L50KJ7UJk",
+    "W4D67hvwdjw",
+    "QP3nFFv1wzo",
+    "oX8-zpF7644",
+    "zdf1s125DUQ",
+    "gdtlS7RIPsM",
+    "rnRMykvNX30",
+    "t6SaDIwyazs",
+    "B4FJcuj-3BQ",
+    "xFsiaSeRCX0",
+    "D9DAMAU2uKU",
+    "kx-lxOXvef0",
+    "IlcvlCWx_e0",
+    "esarKfY5dis",
+    "73ZBIXzbUnU",
+    "wVm9VkvICFc",
+    "0Te9wpQaX8Y",
+    "HS1-uUOkDVk",
+    "ovmGO3u8l0M",
+    "e8EtTzA6-MQ",
+    "X6pZWZ7D78k",
+    "jBEKBmr1GEE",
+    "lf71QSGn0bc",
+    "WGE72mjoOvQ",
+    "kLAdFAwxpuk",
+    "CLOqOOLaNVc",
+    "QH3fMeOXFzA",
+    "6QSmAPrDTkk",
+    "nFzDhBcYFTM",
+    "FlixcIou7h0",
+    "bWRvcC3Aoec",
+    "UqJXBA95sDE",
+    "PVrjRB56vYo",
+    "lF7JIJdz3xs",
+    "9JhBr29wRZs",
+    "XqXbm2SBv6Y",
+    "LK3sDgc5biE",
+    "QrW2iSiL718",
+    "R5giaz8tGWk",
+    "IpsodNkOxlQ",
+    "X1MBm8QK79Y",
+    "Fq_D0PPx22U",
+    "_khTbMp3jW4",
+    "77errMxG_bI",
+    "1K4FGgvMjXQ",
+    "EbwUzzdzS5E",
+    "PPzgQ8N3wUo",
+    "_ajAEvPjh_8",
+    "AlQtdBdkO-M",
+    "QQ7SRuuX96U",
+    "UwzBvfehnYk",
+    "pmmism_a_K0",
+    "l7wCaqT2O0k",
+    "Nz3KrO-U5zQ",
+    "UCoepP37tJQ",
+    "G1H219eP7tw",
+    "wY19znGuyJk",
+    "lnw0-FWRs0E",
+    "hOkwEYkrvig",
+    "Tj_LSzYPyyk",
+    "Z1Jx3Plppc4",
+    "9jqyEcWl9Yc",
+    "pcMpYW4wiGc",
+    "kne2CSd2Meo",
+    "ZJ681A-yJWY",
+    "thNxTRLwHmw"
   ]
 }
