@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:48:15.422Z",
+  "updatedAt": "2026-12-28T01:14:12.490Z",
   "channelsTracked": 76,
   "items": [
     {
@@ -29256,7 +29256,7 @@
         "sup:\\bprize\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "sd69rYVUSiI",
@@ -29290,7 +29290,7 @@
         "sup:\\bprize\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "yHI9BaPBH1M",
@@ -29314,7 +29314,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "GgNfRCOu-HM",
@@ -29338,7 +29338,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "9bxQ5LW5B1I",
