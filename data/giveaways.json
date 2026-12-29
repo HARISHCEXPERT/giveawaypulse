@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T03:00:19.883Z",
+  "updatedAt": "2026-12-29T11:09:11.899Z",
   "channelsTracked": 76,
   "items": [
     {
@@ -29418,7 +29418,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "l-fxBI3tzak",
@@ -29451,7 +29451,7 @@
         "sup:\\bprize\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "sLmc9dFyfgg",
@@ -29483,7 +29483,7 @@
         "desc:\\bfree\\s+(iphone|phone|mobile|laptop|ps5)\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "1vbhPtKurOY",
@@ -29509,7 +29509,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "hHP6e7xGZLs",
@@ -29540,7 +29540,7 @@
         "desc:\\bcontest\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "9H3X2AXGFUM",
@@ -29570,7 +29570,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "7_g1w-0tGYE",
@@ -29600,7 +29600,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "qPDunZWFZAE",
@@ -29630,7 +29630,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "7KqSJ1wCs7Q",
@@ -29660,7 +29660,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "AGNCAEFLAd0",
@@ -29690,7 +29690,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "lw6H2ko9SiI",
@@ -29718,7 +29718,7 @@
         "sup:\\bparticipate\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "7dDYOwNC5Wc",
@@ -29748,7 +29748,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "RlzLRfhACVg",
@@ -29778,7 +29778,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "m37uUKdLfhw",
@@ -29804,7 +29804,7 @@
         "title:\\bgive\\s?-?aways?\\b"
       ],
       "notified": false,
-      "status": "active"
+      "status": "maybe-ended"
     },
     {
       "videoId": "gIFVwBZz_Jg",
@@ -52114,6 +52114,9 @@
     "dPPOc9rr-kM",
     "bVIF6SZm3ts",
     "5690x6ntdeg",
-    "9U-4yM6CDVc"
+    "9U-4yM6CDVc",
+    "0ECgdhUn5vA",
+    "ScHYKYHzqmE",
+    "zYSOLTiJk1I"
   ]
 }
