@@ -1,5 +1,5 @@
 {
-  "queryIndex": 55,
+  "queryIndex": 56,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -576,6 +576,42 @@
       "subs": 65000,
       "category": "other",
       "addedAt": "2026-12-26T00:06:24.647Z"
+    },
+    "UC2bIRUCMsWZ5Sj3OsLW80pA": {
+      "channelId": "UC2bIRUCMsWZ5Sj3OsLW80pA",
+      "title": "PNG GAMING LIVE ",
+      "thumb": "https://yt3.ggpht.com/6xO_cF1OZmEhEZN4zr5MNL2xlzyXYNFoUfHwyV5gqX16NXuga2wnjiLYiCEAnG51HP08sebvhZY=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UU2bIRUCMsWZ5Sj3OsLW80pA",
+      "subs": 92700,
+      "category": "gaming",
+      "addedAt": "2026-12-30T00:45:27.356Z"
+    },
+    "UCFL3pTNQ7b5Cczzv7JGQQYA": {
+      "channelId": "UCFL3pTNQ7b5Cczzv7JGQQYA",
+      "title": "S2B GAMER",
+      "thumb": "https://yt3.ggpht.com/ytc/AIdro_n94ozKu9ASbnR4v3k2zqWg_cTr6RmZNH1mEhBBm7sefMQ=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUFL3pTNQ7b5Cczzv7JGQQYA",
+      "subs": 643000,
+      "category": "gaming",
+      "addedAt": "2026-12-30T00:45:27.357Z"
+    },
+    "UCn7sT0XXbB6pdDxY36Fz-Vg": {
+      "channelId": "UCn7sT0XXbB6pdDxY36Fz-Vg",
+      "title": "Anuu Gaming",
+      "thumb": "https://yt3.ggpht.com/hxmEJVDoloRckDUlpBCwBv2SGixPPuJpD4ZrIxpy6XKMqysJQRXWQVydol0wcaDh2Doq1901=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUn7sT0XXbB6pdDxY36Fz-Vg",
+      "subs": 127000,
+      "category": "gaming",
+      "addedAt": "2026-12-30T00:45:27.358Z"
+    },
+    "UCmiJ8qiIa5Su268WLHAsUZw": {
+      "channelId": "UCmiJ8qiIa5Su268WLHAsUZw",
+      "title": "Alpha Gamer",
+      "thumb": "https://yt3.ggpht.com/OiWvbO0qW6ESlCjbaaciwLry89S86g4WDJWMcOfJL0Q6bjwz1Ch5_jFFQRP5EnjMT4tYADiFS_Q=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUmiJ8qiIa5Su268WLHAsUZw",
+      "subs": 225000,
+      "category": "gaming",
+      "addedAt": "2026-12-30T00:45:27.360Z"
     }
   }
 }
