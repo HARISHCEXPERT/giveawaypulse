@@ -1,5 +1,5 @@
 {
-  "queryIndex": 57,
+  "queryIndex": 58,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -612,6 +612,15 @@
       "subs": 225000,
       "category": "gaming",
       "addedAt": "2026-12-30T00:45:27.360Z"
+    },
+    "UClHbEBqtZxBxnlG32rKsvgw": {
+      "channelId": "UClHbEBqtZxBxnlG32rKsvgw",
+      "title": "Devanshu facts",
+      "thumb": "https://yt3.ggpht.com/zt9aHNCFoeeAkiCkjwGIu-7q84pt2Is0tF8Mue5U2vBv9CmSqsSYC7OMquzbd7xylpNkZRjd=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUlHbEBqtZxBxnlG32rKsvgw",
+      "subs": 116000,
+      "category": "tech",
+      "addedAt": "2026-12-30T22:11:54.631Z"
     }
   }
 }
