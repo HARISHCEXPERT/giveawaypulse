@@ -1,5 +1,5 @@
 {
-  "queryIndex": 60,
+  "queryIndex": 61,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -621,6 +621,15 @@
       "subs": 116000,
       "category": "tech",
       "addedAt": "2026-12-30T22:11:54.631Z"
+    },
+    "UC-EAIpOfA3rY1swJdjCt_eQ": {
+      "channelId": "UC-EAIpOfA3rY1swJdjCt_eQ",
+      "title": "DARK GAMER YT",
+      "thumb": "https://yt3.ggpht.com/in6Hk5pqv547gG2P9109w54r6znlmVkwx_PIvp8Mg1PyWTL0h5WwGYH1ETzchRpHe5fTPq4j=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UU-EAIpOfA3rY1swJdjCt_eQ",
+      "subs": 69000,
+      "category": "gaming",
+      "addedAt": "2027-01-01T00:44:24.236Z"
     }
   }
 }
