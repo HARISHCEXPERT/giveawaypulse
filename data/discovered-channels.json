@@ -1,5 +1,5 @@
 {
-  "queryIndex": 63,
+  "queryIndex": 64,
   "channels": {
     "UCldScWaC5wcLM-xrS2YmWxw": {
       "channelId": "UCldScWaC5wcLM-xrS2YmWxw",
@@ -630,6 +630,15 @@
       "subs": 69000,
       "category": "gaming",
       "addedAt": "2027-01-01T00:44:24.236Z"
+    },
+    "UCqKG7u-vBce2SK1A2ZgQsfQ": {
+      "channelId": "UCqKG7u-vBce2SK1A2ZgQsfQ",
+      "title": "DeoDap",
+      "thumb": "https://yt3.ggpht.com/_VqVp0bqulM7tyAmKFHm35EhOiHrz9Owih_sjI8nQ3VvbZN7uQqPOxxq24Emv3cvBxCiY2GE=s88-c-k-c0x00ffffff-no-rj",
+      "uploads": "UUqKG7u-vBce2SK1A2ZgQsfQ",
+      "subs": 164000,
+      "category": "other",
+      "addedAt": "2027-01-02T14:35:50.701Z"
     }
   }
 }
